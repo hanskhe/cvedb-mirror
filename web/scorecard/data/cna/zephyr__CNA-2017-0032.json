@@ -34,9 +34,9 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 59,
-  "active_cna_count": 383,
-  "percentile": 84.9,
+  "rank": 58,
+  "active_cna_count": 382,
+  "percentile": 85.1,
   "cna_scoring": [
     {
       "total_cves": 275,
@@ -59,6 +59,32 @@
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-76788",
+      "assigningCna": "zephyr",
+      "datePublished": "2026-10-19",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-76787",
+      "assigningCna": "zephyr",
+      "datePublished": "2026-10-19",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
     {
       "cveId": "CVE-2026-78119",
       "assigningCna": "zephyr",
@@ -193,32 +219,6 @@
       "cveId": "CVE-2026-102960",
       "assigningCna": "zephyr",
       "datePublished": "2026-11-25",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-102952",
-      "assigningCna": "zephyr",
-      "datePublished": "2026-11-23",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-102956",
-      "assigningCna": "zephyr",
-      "datePublished": "2026-11-23",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1386,9 +1386,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-76788",
+      "cveId": "CVE-2026-102952",
       "assigningCna": "zephyr",
-      "datePublished": "2026-10-19",
+      "datePublished": "2026-11-23",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1399,9 +1399,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-76787",
+      "cveId": "CVE-2026-102956",
       "assigningCna": "zephyr",
-      "datePublished": "2026-10-19",
+      "datePublished": "2026-11-23",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
