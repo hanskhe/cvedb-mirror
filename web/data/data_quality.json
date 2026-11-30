@@ -8,7 +8,7 @@
     "normalized_matches": 6,
     "partial_matches": 4,
     "unmatched": 28,
-    "exact_match_cves": 410312,
+    "exact_match_cves": 410376,
     "case_mismatch_cves": 185,
     "org_name_match_cves": 838,
     "normalized_match_cves": 1699,
@@ -20,7 +20,7 @@
   "exact_matches": [
     {
       "cna_name": "mitre",
-      "cve_count": 115620,
+      "cve_count": 115621,
       "kev_count": 339,
       "epss_high_count": 1602,
       "official_short_name": "mitre",
@@ -64,7 +64,7 @@
     },
     {
       "cna_name": "VulDB",
-      "cve_count": 18433,
+      "cve_count": 18456,
       "kev_count": 6,
       "epss_high_count": 13,
       "official_short_name": "VulDB",
@@ -86,7 +86,7 @@
     },
     {
       "cna_name": "VulnCheck",
-      "cve_count": 13204,
+      "cve_count": 13207,
       "kev_count": 19,
       "epss_high_count": 12,
       "official_short_name": "VulnCheck",
@@ -685,17 +685,6 @@
       "confidence": "medium"
     },
     {
-      "cna_name": "ZUSO ART",
-      "cve_count": 49,
-      "kev_count": 0,
-      "epss_high_count": 0,
-      "official_short_name": "ZUSO_ART",
-      "official_org_name": "ZUSO Advanced Research Team (ZUSO ART)",
-      "official_id": "CNA-2022-0010",
-      "match_type": "normalized",
-      "confidence": "medium"
-    },
-    {
       "cna_name": "WDC PSIRT",
       "cve_count": 49,
       "kev_count": 0,
@@ -703,6 +692,17 @@
       "official_short_name": "WDC_PSIRT",
       "official_org_name": "Western Digital",
       "official_id": "CNA-2021-0051",
+      "match_type": "normalized",
+      "confidence": "medium"
+    },
+    {
+      "cna_name": "ZUSO ART",
+      "cve_count": 49,
+      "kev_count": 0,
+      "epss_high_count": 0,
+      "official_short_name": "ZUSO_ART",
+      "official_org_name": "ZUSO Advanced Research Team (ZUSO ART)",
+      "official_id": "CNA-2022-0010",
       "match_type": "normalized",
       "confidence": "medium"
     },
