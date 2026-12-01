@@ -8,21 +8,21 @@
     "normalized_matches": 6,
     "partial_matches": 4,
     "unmatched": 28,
-    "exact_match_cves": 410376,
+    "exact_match_cves": 412063,
     "case_mismatch_cves": 185,
-    "org_name_match_cves": 838,
-    "normalized_match_cves": 1699,
+    "org_name_match_cves": 840,
+    "normalized_match_cves": 1704,
     "partial_match_cves": 108,
     "unmatched_cves": 1129,
-    "exact_match_pct": 99.04,
-    "issues_pct": 0.96
+    "exact_match_pct": 99.05,
+    "issues_pct": 0.95
   },
   "exact_matches": [
     {
       "cna_name": "mitre",
-      "cve_count": 115621,
+      "cve_count": 115623,
       "kev_count": 339,
-      "epss_high_count": 1602,
+      "epss_high_count": 1603,
       "official_short_name": "mitre",
       "official_org_name": "MITRE Corporation",
       "official_id": "CNA-1999-0001",
@@ -31,8 +31,8 @@
     },
     {
       "cna_name": "GitHub_M",
-      "cve_count": 23116,
-      "kev_count": 44,
+      "cve_count": 23180,
+      "kev_count": 46,
       "epss_high_count": 63,
       "official_short_name": "GitHub_M",
       "official_org_name": "GitHub, Inc.",
@@ -42,7 +42,7 @@
     },
     {
       "cna_name": "Patchstack",
-      "cve_count": 20078,
+      "cve_count": 20089,
       "kev_count": 0,
       "epss_high_count": 4,
       "official_short_name": "Patchstack",
@@ -53,7 +53,7 @@
     },
     {
       "cna_name": "Linux",
-      "cve_count": 18743,
+      "cve_count": 20004,
       "kev_count": 12,
       "epss_high_count": 1,
       "official_short_name": "Linux",
@@ -64,7 +64,7 @@
     },
     {
       "cna_name": "VulDB",
-      "cve_count": 18456,
+      "cve_count": 18562,
       "kev_count": 6,
       "epss_high_count": 13,
       "official_short_name": "VulDB",
@@ -86,8 +86,8 @@
     },
     {
       "cna_name": "VulnCheck",
-      "cve_count": 13207,
-      "kev_count": 19,
+      "cve_count": 13242,
+      "kev_count": 20,
       "epss_high_count": 12,
       "official_short_name": "VulnCheck",
       "official_org_name": "VulnCheck",
@@ -108,7 +108,7 @@
     },
     {
       "cna_name": "Wordfence",
-      "cve_count": 12533,
+      "cve_count": 12540,
       "kev_count": 1,
       "epss_high_count": 19,
       "official_short_name": "Wordfence",
@@ -119,9 +119,9 @@
     },
     {
       "cna_name": "redhat",
-      "cve_count": 12196,
+      "cve_count": 12227,
       "kev_count": 34,
-      "epss_high_count": 174,
+      "epss_high_count": 176,
       "official_short_name": "redhat",
       "official_org_name": "Red Hat, Inc.",
       "official_id": "CNA-2005-0006",
@@ -229,9 +229,9 @@
     },
     {
       "cna_name": "apache",
-      "cve_count": 3335,
+      "cve_count": 3372,
       "kev_count": 37,
-      "epss_high_count": 131,
+      "epss_high_count": 132,
       "official_short_name": "apache",
       "official_org_name": "Apache Software Foundation",
       "official_id": "CNA-2016-0004",
@@ -240,7 +240,7 @@
     },
     {
       "cna_name": "jpcert",
-      "cve_count": 3302,
+      "cve_count": 3309,
       "kev_count": 7,
       "epss_high_count": 5,
       "official_short_name": "jpcert",
@@ -284,7 +284,7 @@
     },
     {
       "cna_name": "dell",
-      "cve_count": 2779,
+      "cve_count": 2793,
       "kev_count": 3,
       "epss_high_count": 11,
       "official_short_name": "dell",
@@ -328,7 +328,7 @@
     },
     {
       "cna_name": "huawei",
-      "cve_count": 2226,
+      "cve_count": 2234,
       "kev_count": 0,
       "epss_high_count": 1,
       "official_short_name": "huawei",
@@ -405,7 +405,7 @@
     },
     {
       "cna_name": "INCIBE",
-      "cve_count": 1263,
+      "cve_count": 1264,
       "kev_count": 0,
       "epss_high_count": 1,
       "official_short_name": "INCIBE",
@@ -460,7 +460,7 @@
     },
     {
       "cna_name": "twcert",
-      "cve_count": 952,
+      "cve_count": 954,
       "kev_count": 3,
       "epss_high_count": 1,
       "official_short_name": "twcert",
@@ -482,7 +482,7 @@
     },
     {
       "cna_name": "vmware",
-      "cve_count": 928,
+      "cve_count": 929,
       "kev_count": 34,
       "epss_high_count": 20,
       "official_short_name": "vmware",
@@ -493,7 +493,7 @@
     },
     {
       "cna_name": "TR-CERT",
-      "cve_count": 914,
+      "cve_count": 915,
       "kev_count": 0,
       "epss_high_count": 0,
       "official_short_name": "TR-CERT",
@@ -525,6 +525,17 @@
       "confidence": "high"
     },
     {
+      "cna_name": "CERTVDE",
+      "cve_count": 785,
+      "kev_count": 0,
+      "epss_high_count": 9,
+      "official_short_name": "CERTVDE",
+      "official_org_name": "CERT@VDE",
+      "official_id": "CNA-2020-0010",
+      "match_type": "exact_short",
+      "confidence": "high"
+    },
+    {
       "cna_name": "JetBrains",
       "cve_count": 776,
       "kev_count": 4,
@@ -532,17 +543,6 @@
       "official_short_name": "JetBrains",
       "official_org_name": "JetBrains s.r.o.",
       "official_id": "CNA-2022-0004",
-      "match_type": "exact_short",
-      "confidence": "high"
-    },
-    {
-      "cna_name": "CERTVDE",
-      "cve_count": 770,
-      "kev_count": 0,
-      "epss_high_count": 9,
-      "official_short_name": "CERTVDE",
-      "official_org_name": "CERT@VDE",
-      "official_id": "CNA-2020-0010",
       "match_type": "exact_short",
       "confidence": "high"
     },
@@ -559,7 +559,7 @@
     },
     {
       "cna_name": "HCL",
-      "cve_count": 680,
+      "cve_count": 694,
       "kev_count": 0,
       "epss_high_count": 0,
       "official_short_name": "HCL",
@@ -596,7 +596,7 @@
     },
     {
       "cna_name": "SICK AG",
-      "cve_count": 164,
+      "cve_count": 165,
       "kev_count": 0,
       "epss_high_count": 0,
       "official_short_name": "SICK_AG",
@@ -640,7 +640,7 @@
     },
     {
       "cna_name": "SNOWFLAKE",
-      "cve_count": 23,
+      "cve_count": 24,
       "kev_count": 0,
       "epss_high_count": 0,
       "official_short_name": "SNOW",
@@ -664,7 +664,7 @@
     },
     {
       "cna_name": "Document Fdn.",
-      "cve_count": 83,
+      "cve_count": 87,
       "kev_count": 0,
       "epss_high_count": 1,
       "official_short_name": "Document_Fdn.",
@@ -686,7 +686,7 @@
     },
     {
       "cna_name": "WDC PSIRT",
-      "cve_count": 49,
+      "cve_count": 50,
       "kev_count": 0,
       "epss_high_count": 0,
       "official_short_name": "WDC_PSIRT",
