@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T04:47:49.993882Z",
+  "generated_at": "2026-12-04T22:48:52.424177Z",
   "systems": {
     "cvss": {
       "name": "CVSS",
       "full_name": "Common Vulnerability Scoring System",
       "description": "Measures severity/impact of vulnerabilities",
       "question": "How bad is it?",
-      "total_scored": 590694,
+      "total_scored": 591488,
       "source": "NVD / Vendors",
       "update_frequency": "Per CVE publication"
     },
@@ -15,7 +15,7 @@
       "full_name": "Exploit Prediction Scoring System",
       "description": "Predicts likelihood of exploitation in 30 days",
       "question": "Will it be exploited?",
-      "total_scored": 418178,
+      "total_scored": 418760,
       "source": "FIRST.org",
       "update_frequency": "Daily"
     },
@@ -24,18 +24,18 @@
       "full_name": "Known Exploited Vulnerabilities",
       "description": "Confirmed actively exploited vulnerabilities",
       "question": "Is it being exploited?",
-      "total_scored": 1811,
+      "total_scored": 1814,
       "source": "CISA",
       "update_frequency": "As exploits are confirmed"
     }
   },
   "overlaps": {
-    "epss_and_kev": 1810,
+    "epss_and_kev": 1814,
     "high_epss_in_kev": 960,
-    "kev_coverage_by_epss": 99.9
+    "kev_coverage_by_epss": 100.0
   },
   "insights": {
-    "epss_gt_05_not_kev": 3531,
-    "kev_with_low_epss": 432
+    "epss_gt_05_not_kev": 3528,
+    "kev_with_low_epss": 435
   }
 }

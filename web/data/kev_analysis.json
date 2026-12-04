@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T04:47:49.543220Z",
-  "catalog_version": "2026.12.03",
-  "total_kev_cves": 1811,
+  "generated_at": "2026-12-04T22:48:51.792313Z",
+  "catalog_version": "2026.12.04",
+  "total_kev_cves": 1814,
   "statistics": {
-    "added_last_30_days": 44,
-    "added_last_90_days": 116,
+    "added_last_30_days": 47,
+    "added_last_90_days": 119,
     "ransomware_associated": 362
   },
   "by_year_added": {
@@ -13,7 +13,7 @@
     "2023": 187,
     "2024": 186,
     "2025": 245,
-    "2026": 327
+    "2026": 330
   },
   "by_year_cve": {
     "2002": 1,
@@ -39,7 +39,7 @@
     "2023": 168,
     "2024": 166,
     "2025": 191,
-    "2026": 234
+    "2026": 237
   },
   "by_year_published": {
     "2002": 1,
@@ -65,7 +65,7 @@
     "2023": 168,
     "2024": 161,
     "2025": 200,
-    "2026": 244
+    "2026": 247
   },
   "awaiting_nvd": {
     "count": 0,
@@ -133,12 +133,12 @@
     "2026-09": 43,
     "2026-10": 36,
     "2026-11": 44,
-    "2026-12": 1
+    "2026-12": 4
   },
   "top_vendors": [
     [
       "Microsoft",
-      391
+      392
     ],
     [
       "Cisco",
@@ -383,6 +383,30 @@
   ],
   "recent_additions": [
     {
+      "cve_id": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-80326",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": "Unknown"
+    },
+    {
       "cve_id": "CVE-2026-87887",
       "vendor": "Acronis",
       "product": "Acronis Backup",
@@ -516,30 +540,6 @@
       "product": "Web Experimentation",
       "date_added": "2026-11-24",
       "due_date": "2026-11-27",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-131914",
-      "vendor": "Idunno",
-      "product": "AntiCsrf",
-      "date_added": "2026-11-24",
-      "due_date": "2026-11-27",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-132165",
-      "vendor": "Drupal",
-      "product": "Core",
-      "date_added": "2026-11-24",
-      "due_date": "2026-11-27",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-133968",
-      "vendor": "Project MONAI",
-      "product": "MONAI Label",
-      "date_added": "2026-11-23",
-      "due_date": "2026-11-26",
       "ransomware": "Unknown"
     }
   ]
