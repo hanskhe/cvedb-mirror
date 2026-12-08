@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "Arm",
-    "total_cves": 14,
-    "total_cves_scored": 14,
+    "total_cves": 20,
+    "total_cves_scored": 20,
     "organizationName": "Arm Limited",
     "scope": "Arm-branded products and technologies and Arm-managed open source projects.",
     "advisories": [
@@ -34,22 +34,22 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 353,
-  "active_cna_count": 379,
-  "percentile": 7.1,
+  "rank": 374,
+  "active_cna_count": 384,
+  "percentile": 2.9,
   "cna_scoring": [
     {
-      "total_cves": 14,
-      "total_cves_scored": 14,
-      "recent_cves_count": 14,
-      "overall_average_score": 65.0,
+      "total_cves": 20,
+      "total_cves_scored": 20,
+      "recent_cves_count": 20,
+      "overall_average_score": 63.5,
       "average_foundational_completeness": 50.0,
-      "average_root_cause_analysis": 15.0,
+      "average_root_cause_analysis": 13.5,
       "average_software_identification": 0.0,
       "average_severity_context": 0.0,
       "average_patchinfo": 0.0,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 100.0,
+      "percent_root_cause_analysis": 90.0,
       "percent_software_identification": 0.0,
       "percent_severity_and_impact": 0.0,
       "percent_patchinfo": 0.0,
@@ -59,6 +59,136 @@
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-92833",
+      "assigningCna": "Arm",
+      "datePublished": "2026-12-08",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-13160",
+      "assigningCna": "Arm",
+      "datePublished": "2026-12-08",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-9040",
+      "assigningCna": "Arm",
+      "datePublished": "2026-09-08",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-9034",
+      "assigningCna": "Arm",
+      "datePublished": "2026-09-08",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-115680",
+      "assigningCna": "Arm",
+      "datePublished": "2026-10-26",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-115679",
+      "assigningCna": "Arm",
+      "datePublished": "2026-10-26",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-115678",
+      "assigningCna": "Arm",
+      "datePublished": "2026-10-26",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-7477",
+      "assigningCna": "Arm",
+      "datePublished": "2026-09-08",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-7476",
+      "assigningCna": "Arm",
+      "datePublished": "2026-09-08",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-7478",
+      "assigningCna": "Arm",
+      "datePublished": "2026-12-08",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
     {
       "cveId": "CVE-2026-12387",
       "assigningCna": "Arm",
@@ -86,59 +216,7 @@
       }
     },
     {
-      "cveId": "CVE-2026-115678",
-      "assigningCna": "Arm",
-      "datePublished": "2026-10-26",
-      "totalCveScore": 65,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-115679",
-      "assigningCna": "Arm",
-      "datePublished": "2026-10-26",
-      "totalCveScore": 65,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-115680",
-      "assigningCna": "Arm",
-      "datePublished": "2026-10-26",
-      "totalCveScore": 65,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-9034",
-      "assigningCna": "Arm",
-      "datePublished": "2026-09-08",
-      "totalCveScore": 65,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-9040",
+      "cveId": "CVE-2026-5729",
       "assigningCna": "Arm",
       "datePublished": "2026-09-08",
       "totalCveScore": 65,
@@ -154,6 +232,32 @@
       "cveId": "CVE-2026-11891",
       "assigningCna": "Arm",
       "datePublished": "2026-09-08",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-19096",
+      "assigningCna": "Arm",
+      "datePublished": "2026-12-08",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-19095",
+      "assigningCna": "Arm",
+      "datePublished": "2026-12-08",
       "totalCveScore": 65,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -190,39 +294,13 @@
       }
     },
     {
-      "cveId": "CVE-2026-5729",
+      "cveId": "CVE-2025-14818",
       "assigningCna": "Arm",
-      "datePublished": "2026-09-08",
-      "totalCveScore": 65,
+      "datePublished": "2026-12-08",
+      "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-7476",
-      "assigningCna": "Arm",
-      "datePublished": "2026-09-08",
-      "totalCveScore": 65,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-7477",
-      "assigningCna": "Arm",
-      "datePublished": "2026-09-08",
-      "totalCveScore": 65,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
+        "rootCauseAnalysis": 0,
         "severityAndImpactContext": 0,
         "softwareIdentification": 0,
         "patchinfo": 0
