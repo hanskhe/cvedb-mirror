@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T14:05:10.367043Z",
-  "catalog_version": "2026.12.04",
-  "total_kev_cves": 1814,
+  "generated_at": "2026-12-08T19:02:22.785362Z",
+  "catalog_version": "2026.12.08",
+  "total_kev_cves": 1815,
   "statistics": {
-    "added_last_30_days": 45,
-    "added_last_90_days": 119,
-    "ransomware_associated": 362
+    "added_last_30_days": 46,
+    "added_last_90_days": 116,
+    "ransomware_associated": 363
   },
   "by_year_added": {
     "2021": 311,
@@ -13,7 +13,7 @@
     "2023": 187,
     "2024": 186,
     "2025": 245,
-    "2026": 330
+    "2026": 331
   },
   "by_year_cve": {
     "2002": 1,
@@ -39,7 +39,7 @@
     "2023": 168,
     "2024": 166,
     "2025": 191,
-    "2026": 237
+    "2026": 238
   },
   "by_year_published": {
     "2002": 1,
@@ -65,7 +65,7 @@
     "2023": 168,
     "2024": 161,
     "2025": 200,
-    "2026": 247
+    "2026": 248
   },
   "awaiting_nvd": {
     "count": 0,
@@ -133,12 +133,12 @@
     "2026-09": 43,
     "2026-10": 36,
     "2026-11": 44,
-    "2026-12": 4
+    "2026-12": 5
   },
   "top_vendors": [
     [
       "Microsoft",
-      392
+      393
     ],
     [
       "Cisco",
@@ -251,11 +251,11 @@
       25
     ],
     [
-      "Synacor - Zimbra Collaboration Suite (ZCS)",
-      17
+      "Microsoft - Exchange Server",
+      18
     ],
     [
-      "Microsoft - Exchange Server",
+      "Synacor - Zimbra Collaboration Suite (ZCS)",
       17
     ],
     [
@@ -349,6 +349,10 @@
       37
     ],
     [
+      "CWE-79",
+      34
+    ],
+    [
       "CWE-77",
       34
     ],
@@ -358,10 +362,6 @@
     ],
     [
       "CWE-122",
-      33
-    ],
-    [
-      "CWE-79",
       33
     ],
     [
@@ -382,6 +382,14 @@
     ]
   ],
   "recent_additions": [
+    {
+      "cve_id": "CVE-2026-145693",
+      "vendor": "Microsoft",
+      "product": "Exchange Server",
+      "date_added": "2026-12-07",
+      "due_date": "2026-12-10",
+      "ransomware": "Unknown"
+    },
     {
       "cve_id": "CVE-2026-139934",
       "vendor": "Microsoft",
@@ -532,14 +540,6 @@
       "product": "MiCollab",
       "date_added": "2026-11-25",
       "due_date": "2026-11-28",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-132224",
-      "vendor": "Optimizely",
-      "product": "Web Experimentation",
-      "date_added": "2026-11-24",
-      "due_date": "2026-11-27",
       "ransomware": "Unknown"
     }
   ]
