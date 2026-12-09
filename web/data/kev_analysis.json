@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T19:02:22.785362Z",
-  "catalog_version": "2026.12.08",
-  "total_kev_cves": 1815,
+  "generated_at": "2026-12-09T21:37:09.054258Z",
+  "catalog_version": "2026.12.09",
+  "total_kev_cves": 1821,
   "statistics": {
-    "added_last_30_days": 46,
-    "added_last_90_days": 116,
+    "added_last_30_days": 52,
+    "added_last_90_days": 118,
     "ransomware_associated": 363
   },
   "by_year_added": {
@@ -13,7 +13,7 @@
     "2023": 187,
     "2024": 186,
     "2025": 245,
-    "2026": 331
+    "2026": 337
   },
   "by_year_cve": {
     "2002": 1,
@@ -39,7 +39,7 @@
     "2023": 168,
     "2024": 166,
     "2025": 191,
-    "2026": 238
+    "2026": 244
   },
   "by_year_published": {
     "2002": 1,
@@ -65,7 +65,7 @@
     "2023": 168,
     "2024": 161,
     "2025": 200,
-    "2026": 248
+    "2026": 254
   },
   "awaiting_nvd": {
     "count": 0,
@@ -133,16 +133,16 @@
     "2026-09": 43,
     "2026-10": 36,
     "2026-11": 44,
-    "2026-12": 5
+    "2026-12": 11
   },
   "top_vendors": [
     [
       "Microsoft",
-      393
+      394
     ],
     [
       "Cisco",
-      104
+      105
     ],
     [
       "Apple",
@@ -170,7 +170,7 @@
     ],
     [
       "Linux",
-      32
+      33
     ],
     [
       "Fortinet",
@@ -235,12 +235,12 @@
       36
     ],
     [
-      "Adobe - Flash Player",
+      "Linux - Kernel",
       33
     ],
     [
-      "Linux - Kernel",
-      32
+      "Adobe - Flash Player",
+      33
     ],
     [
       "Microsoft - Office",
@@ -302,7 +302,7 @@
   "top_cwes": [
     [
       "CWE-20",
-      120
+      121
     ],
     [
       "CWE-78",
@@ -325,11 +325,11 @@
       83
     ],
     [
-      "CWE-502",
-      74
+      "CWE-94",
+      75
     ],
     [
-      "CWE-94",
+      "CWE-502",
       74
     ],
     [
@@ -370,7 +370,7 @@
     ],
     [
       "CWE-918",
-      26
+      27
     ],
     [
       "CWE-434",
@@ -382,6 +382,54 @@
     ]
   ],
   "recent_additions": [
+    {
+      "cve_id": "CVE-2026-23871",
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-23",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-52910",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-142748",
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-145717",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-144435",
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-23",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-131530",
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "ransomware": "Unknown"
+    },
     {
       "cve_id": "CVE-2026-145693",
       "vendor": "Microsoft",
@@ -490,54 +538,6 @@
       "cve_id": "CVE-2023-25914",
       "vendor": "Danfoss",
       "product": "AK-SM 800A Series",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2023-25915",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-133324",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-133275",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-133311",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date_added": "2026-11-25",
-      "due_date": "2026-12-09",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-133303",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-133323",
-      "vendor": "Mitel",
-      "product": "MiCollab",
       "date_added": "2026-11-25",
       "due_date": "2026-11-28",
       "ransomware": "Unknown"
