@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "CERT-PL",
-    "total_cves": 270,
-    "total_cves_scored": 270,
+    "total_cves": 271,
+    "total_cves_scored": 271,
     "organizationName": "CERT.PL",
     "scope": "Vulnerabilities in software discovered by CERT.PL, and vulnerabilities reported to CERT.PL for coordinated disclosure, which are not in another CNA’s scope.",
     "advisories": [
@@ -43,24 +43,24 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 76,
-  "active_cna_count": 389,
-  "percentile": 80.7,
+  "active_cna_count": 390,
+  "percentile": 80.8,
   "cna_scoring": [
     {
-      "total_cves": 270,
-      "total_cves_scored": 270,
-      "recent_cves_count": 270,
-      "overall_average_score": 86.89,
+      "total_cves": 271,
+      "total_cves_scored": 271,
+      "recent_cves_count": 271,
+      "overall_average_score": 86.94,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
-      "average_software_identification": 5.41,
+      "average_software_identification": 5.46,
       "average_severity_context": 15.0,
       "average_patchinfo": 1.48,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 100.0,
-      "percent_software_identification": 54.07,
+      "percent_software_identification": 54.61,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 14.81,
+      "percent_patchinfo": 14.76,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -1732,19 +1732,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-8335",
-      "assigningCna": "CERT-PL",
-      "datePublished": "2026-06-10",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-86060",
       "assigningCna": "CERT-PL",
       "datePublished": "2026-09-05",
@@ -2924,6 +2911,32 @@
         "rootCauseAnalysis": 15,
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-132226",
+      "assigningCna": "CERT-PL",
+      "datePublished": "2026-12-11",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-132225",
+      "assigningCna": "CERT-PL",
+      "datePublished": "2026-12-11",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
         "patchinfo": 0
       }
     },

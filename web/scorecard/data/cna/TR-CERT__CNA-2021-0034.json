@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "TR-CERT",
-    "total_cves": 304,
-    "total_cves_scored": 304,
+    "total_cves": 306,
+    "total_cves_scored": 306,
     "organizationName": "TR-CERT (Computer Emergency Response Team of the Republic of Türkiye)",
     "scope": "Vulnerability assignment related to its vulnerability coordination role.",
     "advisories": [
@@ -34,14 +34,14 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 132,
-  "active_cna_count": 389,
-  "percentile": 66.3,
+  "rank": 133,
+  "active_cna_count": 390,
+  "percentile": 66.2,
   "cna_scoring": [
     {
-      "total_cves": 304,
-      "total_cves_scored": 304,
-      "recent_cves_count": 304,
+      "total_cves": 306,
+      "total_cves_scored": 306,
+      "recent_cves_count": 306,
       "overall_average_score": 80.0,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
@@ -1529,6 +1529,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-18033",
+      "assigningCna": "TR-CERT",
+      "datePublished": "2026-12-11",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-18198",
       "assigningCna": "TR-CERT",
       "datePublished": "2026-09-04",
@@ -1636,6 +1649,19 @@
       "cveId": "CVE-2026-18782",
       "assigningCna": "TR-CERT",
       "datePublished": "2026-09-30",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-18213",
+      "assigningCna": "TR-CERT",
+      "datePublished": "2026-12-11",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
