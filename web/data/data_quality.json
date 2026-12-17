@@ -1,26 +1,26 @@
 {
   "stats": {
-    "total_cnas_in_analysis": 513,
+    "total_cnas_in_analysis": 514,
     "official_cna_registry_count": 585,
-    "exact_matches": 469,
+    "exact_matches": 471,
     "case_mismatches": 1,
     "org_name_matches": 6,
     "normalized_matches": 6,
     "partial_matches": 4,
-    "unmatched": 27,
-    "exact_match_cves": 425259,
+    "unmatched": 26,
+    "exact_match_cves": 425471,
     "case_mismatch_cves": 185,
     "org_name_match_cves": 876,
     "normalized_match_cves": 1710,
     "partial_match_cves": 115,
-    "unmatched_cves": 1152,
-    "exact_match_pct": 99.06,
-    "issues_pct": 0.94
+    "unmatched_cves": 1125,
+    "exact_match_pct": 99.07,
+    "issues_pct": 0.93
   },
   "exact_matches": [
     {
       "cna_name": "mitre",
-      "cve_count": 115660,
+      "cve_count": 115666,
       "kev_count": 339,
       "epss_high_count": 1779,
       "official_short_name": "mitre",
@@ -53,7 +53,7 @@
     },
     {
       "cna_name": "Patchstack",
-      "cve_count": 20924,
+      "cve_count": 20954,
       "kev_count": 0,
       "epss_high_count": 12,
       "official_short_name": "Patchstack",
@@ -64,7 +64,7 @@
     },
     {
       "cna_name": "VulDB",
-      "cve_count": 19187,
+      "cve_count": 19195,
       "kev_count": 6,
       "epss_high_count": 35,
       "official_short_name": "VulDB",
@@ -86,7 +86,7 @@
     },
     {
       "cna_name": "VulnCheck",
-      "cve_count": 15475,
+      "cve_count": 15491,
       "kev_count": 20,
       "epss_high_count": 42,
       "official_short_name": "VulnCheck",
@@ -108,7 +108,7 @@
     },
     {
       "cna_name": "Wordfence",
-      "cve_count": 13006,
+      "cve_count": 13041,
       "kev_count": 1,
       "epss_high_count": 58,
       "official_short_name": "Wordfence",
@@ -119,7 +119,7 @@
     },
     {
       "cna_name": "redhat",
-      "cve_count": 12535,
+      "cve_count": 12542,
       "kev_count": 34,
       "epss_high_count": 188,
       "official_short_name": "redhat",
@@ -229,7 +229,7 @@
     },
     {
       "cna_name": "apache",
-      "cve_count": 3594,
+      "cve_count": 3619,
       "kev_count": 39,
       "epss_high_count": 187,
       "official_short_name": "apache",
@@ -251,7 +251,7 @@
     },
     {
       "cna_name": "jpcert",
-      "cve_count": 3327,
+      "cve_count": 3329,
       "kev_count": 7,
       "epss_high_count": 9,
       "official_short_name": "jpcert",
@@ -382,6 +382,17 @@
       "confidence": "high"
     },
     {
+      "cna_name": "GitLab",
+      "cve_count": 1647,
+      "kev_count": 7,
+      "epss_high_count": 26,
+      "official_short_name": "GitLab",
+      "official_org_name": "GitLab Inc.",
+      "official_id": "CNA-2020-0018",
+      "match_type": "exact_short",
+      "confidence": "high"
+    },
+    {
       "cna_name": "jenkins",
       "cve_count": 1646,
       "kev_count": 3,
@@ -389,17 +400,6 @@
       "official_short_name": "jenkins",
       "official_org_name": "Jenkins Project",
       "official_id": "CNA-2018-0015",
-      "match_type": "exact_short",
-      "confidence": "high"
-    },
-    {
-      "cna_name": "GitLab",
-      "cve_count": 1645,
-      "kev_count": 7,
-      "epss_high_count": 26,
-      "official_short_name": "GitLab",
-      "official_org_name": "GitLab Inc.",
-      "official_id": "CNA-2020-0018",
       "match_type": "exact_short",
       "confidence": "high"
     },
@@ -526,7 +526,7 @@
     },
     {
       "cna_name": "Joomla",
-      "cve_count": 863,
+      "cve_count": 866,
       "kev_count": 6,
       "epss_high_count": 8,
       "official_short_name": "Joomla",
@@ -806,7 +806,7 @@
       "confidence": null
     },
     {
-      "cna_name": "TML",
+      "cna_name": "TV",
       "cve_count": 64,
       "kev_count": 0,
       "epss_high_count": 0,
@@ -814,7 +814,7 @@
       "confidence": null
     },
     {
-      "cna_name": "TV",
+      "cna_name": "TML",
       "cve_count": 64,
       "kev_count": 0,
       "epss_high_count": 0,
@@ -848,14 +848,6 @@
     {
       "cna_name": "F-SecureUS",
       "cve_count": 46,
-      "kev_count": 0,
-      "epss_high_count": 0,
-      "match_type": null,
-      "confidence": null
-    },
-    {
-      "cna_name": "PureStorage",
-      "cve_count": 27,
       "kev_count": 0,
       "epss_high_count": 0,
       "match_type": null,
