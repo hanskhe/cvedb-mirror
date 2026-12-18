@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T10:20:58.026057Z",
-  "catalog_version": "2026.12.16",
-  "total_kev_cves": 1850,
+  "generated_at": "2026-12-18T13:16:56.303485Z",
+  "catalog_version": "2026.12.17",
+  "total_kev_cves": 1853,
   "statistics": {
-    "added_last_30_days": 69,
+    "added_last_30_days": 71,
     "added_last_90_days": 137,
     "ransomware_associated": 366
   },
@@ -13,7 +13,7 @@
     "2023": 187,
     "2024": 186,
     "2025": 245,
-    "2026": 366
+    "2026": 369
   },
   "by_year_cve": {
     "2002": 1,
@@ -39,7 +39,7 @@
     "2023": 169,
     "2024": 170,
     "2025": 197,
-    "2026": 259
+    "2026": 262
   },
   "by_year_published": {
     "2002": 1,
@@ -65,7 +65,7 @@
     "2023": 169,
     "2024": 165,
     "2025": 206,
-    "2026": 269
+    "2026": 272
   },
   "awaiting_nvd": {
     "count": 0,
@@ -133,7 +133,7 @@
     "2026-09": 43,
     "2026-10": 36,
     "2026-11": 44,
-    "2026-12": 40
+    "2026-12": 43
   },
   "top_vendors": [
     [
@@ -306,7 +306,7 @@
     ],
     [
       "CWE-78",
-      117
+      118
     ],
     [
       "CWE-787",
@@ -338,7 +338,7 @@
     ],
     [
       "CWE-306",
-      44
+      45
     ],
     [
       "CWE-843",
@@ -382,6 +382,30 @@
     ]
   ],
   "recent_additions": [
+    {
+      "cve_id": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware": "Unknown"
+    },
     {
       "cve_id": "CVE-2022-32793",
       "vendor": "Apple",
@@ -514,30 +538,6 @@
       "cve_id": "CVE-2024-37152",
       "vendor": "Argo Project",
       "product": "Argo CD",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2023-45648",
-      "vendor": "Apache",
-      "product": "Tomcat",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2022-0342",
-      "vendor": "Zyxel",
-      "product": "Multiple Firewalls",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-142383",
-      "vendor": "Fortinet",
-      "product": "FortiWeb",
       "date_added": "2026-12-16",
       "due_date": "2026-12-19",
       "ransomware": "Unknown"
