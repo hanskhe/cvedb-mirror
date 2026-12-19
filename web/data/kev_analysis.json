@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T13:16:56.303485Z",
-  "catalog_version": "2026.12.17",
-  "total_kev_cves": 1853,
+  "generated_at": "2026-12-19T00:54:27.482951Z",
+  "catalog_version": "2026.12.18",
+  "total_kev_cves": 1861,
   "statistics": {
-    "added_last_30_days": 71,
-    "added_last_90_days": 137,
+    "added_last_30_days": 75,
+    "added_last_90_days": 145,
     "ransomware_associated": 366
   },
   "by_year_added": {
@@ -13,7 +13,7 @@
     "2023": 187,
     "2024": 186,
     "2025": 245,
-    "2026": 369
+    "2026": 377
   },
   "by_year_cve": {
     "2002": 1,
@@ -39,7 +39,7 @@
     "2023": 169,
     "2024": 170,
     "2025": 197,
-    "2026": 262
+    "2026": 270
   },
   "by_year_published": {
     "2002": 1,
@@ -65,7 +65,7 @@
     "2023": 169,
     "2024": 165,
     "2025": 206,
-    "2026": 272
+    "2026": 280
   },
   "awaiting_nvd": {
     "count": 0,
@@ -133,7 +133,7 @@
     "2026-09": 43,
     "2026-10": 36,
     "2026-11": 44,
-    "2026-12": 43
+    "2026-12": 51
   },
   "top_vendors": [
     [
@@ -189,6 +189,10 @@
       26
     ],
     [
+      "Mitel",
+      20
+    ],
+    [
       "SonicWall",
       20
     ],
@@ -211,10 +215,6 @@
     [
       "Samsung",
       15
-    ],
-    [
-      "Zyxel",
-      14
     ]
   ],
   "top_products": [
@@ -263,6 +263,10 @@
       16
     ],
     [
+      "Mitel - MiCollab",
+      14
+    ],
+    [
       "Palo Alto Networks - PAN-OS",
       14
     ],
@@ -293,20 +297,16 @@
     [
       "Apple - iOS, iPadOS, and macOS",
       11
-    ],
-    [
-      "Microsoft - SharePoint",
-      10
     ]
   ],
   "top_cwes": [
     [
-      "CWE-20",
+      "CWE-78",
       122
     ],
     [
-      "CWE-78",
-      118
+      "CWE-20",
+      122
     ],
     [
       "CWE-787",
@@ -354,7 +354,7 @@
     ],
     [
       "CWE-89",
-      34
+      35
     ],
     [
       "CWE-122",
@@ -374,7 +374,7 @@
     ],
     [
       "CWE-434",
-      25
+      26
     ],
     [
       "CWE-200",
@@ -382,6 +382,86 @@
     ]
   ],
   "recent_additions": [
+    {
+      "cve_id": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146879",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146868",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146859",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146857",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-155117",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-155111",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-155112",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "ransomware": "Unknown"
+    },
     {
       "cve_id": "CVE-2026-151754",
       "vendor": "Barracuda Networks",
@@ -458,86 +538,6 @@
       "cve_id": "CVE-2026-58072",
       "vendor": "Veeam",
       "product": "Service Provider Console",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-58073",
-      "vendor": "Veeam",
-      "product": "Service Provider Console",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-41225",
-      "vendor": "F5",
-      "product": "BIG-IP",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2025-54249",
-      "vendor": "Adobe",
-      "product": "Experience Manager",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-30",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2025-4576",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2025-4123",
-      "vendor": "Grafana",
-      "product": "Grafana",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-30",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2025-4388",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2025-46337",
-      "vendor": "ADOdb",
-      "product": "ADOdb",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2024-38474",
-      "vendor": "Apache",
-      "product": "HTTP Server",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2024-25608",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-30",
-      "ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2024-37152",
-      "vendor": "Argo Project",
-      "product": "Argo CD",
       "date_added": "2026-12-16",
       "due_date": "2026-12-19",
       "ransomware": "Unknown"
