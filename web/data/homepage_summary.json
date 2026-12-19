@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T00:54:28.104749Z",
-  "data_as_of": "2026-12-19T00:47:03.196297Z",
+  "generated_at": "2026-12-19T09:38:42.884662Z",
+  "data_as_of": "2026-12-19T09:30:40.622140Z",
   "data_age_hours": 0.0,
-  "source_last_run": "2026-12-19T00:44:13.589017+00:00",
-  "source_age_hours": 0.1,
-  "source_cve_count": 450195,
+  "source_last_run": "2026-12-19T09:11:11.520371+00:00",
+  "source_age_hours": 0.4,
+  "source_cve_count": 450203,
   "current_year": 2026,
   "yearly_summary": {
     "years": {
@@ -118,7 +118,7 @@
       },
       "2026": {
         "year": 2026,
-        "total_cves": 121770
+        "total_cves": 121778
       }
     }
   },
@@ -342,15 +342,15 @@
       },
       {
         "year": 2026,
-        "cves": 121770,
-        "growth_rate": 162.3,
-        "growth_absolute": 75354,
+        "cves": 121778,
+        "growth_rate": 162.4,
+        "growth_absolute": 75362,
         "is_ytd": true,
-        "projected_full_year": 125909,
+        "projected_full_year": 125917,
         "ytd_vs_prev_full": 152.9,
-        "ytd_vs_prev_ytd": 162.3,
+        "ytd_vs_prev_ytd": 162.4,
         "prev_year_ytd_actual": 46416,
-        "growth_rate_3yr_avg": 162.3
+        "growth_rate_3yr_avg": 162.4
       }
     ]
   },
@@ -519,19 +519,19 @@
       },
       "v3.1": {
         "5.3": 13466,
-        "7.5": 26246,
-        "9.8": 22314,
+        "7.5": 26247,
+        "9.8": 22315,
         "8.2": 2765,
-        "7.8": 23077,
+        "7.8": 23078,
         "5.5": 17908,
         "7.1": 8354,
-        "8.8": 22220,
+        "8.8": 22222,
         "7.3": 6237,
-        "9.1": 4107,
+        "9.1": 4108,
         "3.3": 2253,
         "6.5": 21973,
         "6.1": 11034,
-        "4.8": 3289,
+        "4.8": 3290,
         "7.0": 2667,
         "5.9": 4487,
         "8.4": 1804,
@@ -545,7 +545,7 @@
         "5.6": 516,
         "8.1": 6908,
         "7.2": 5850,
-        "5.4": 12464,
+        "5.4": 12465,
         "4.6": 1095,
         "6.8": 2799,
         "4.4": 2212,
@@ -568,7 +568,7 @@
         "6.6": 961,
         "6.4": 4706,
         "8.6": 1748,
-        "6.2": 1272,
+        "6.2": 1273,
         "5.1": 448,
         "4.1": 489,
         "2.5": 360,
@@ -610,8 +610,8 @@
         "7.3": 660,
         "9.3": 2613,
         "7.2": 512,
-        "8.6": 1830,
-        "6.9": 4939,
+        "8.6": 1831,
+        "6.9": 4940,
         "5.9": 437,
         "5.1": 2954,
         "8.8": 957,
@@ -627,11 +627,11 @@
         "5.4": 324,
         "2.3": 957,
         "8.2": 958,
-        "9.4": 658,
+        "9.4": 659,
         "1.9": 926,
         "9.0": 124,
         "1.0": 67,
-        "8.5": 1551,
+        "8.5": 1553,
         "7.5": 273,
         "8.9": 414,
         "5.7": 302,
@@ -693,7 +693,7 @@
       }
     },
     "kev_global_count": 1861,
-    "total_scores_all_versions": 605869
+    "total_scores_all_versions": 605883
   },
   "epss_analysis": {
     "statistics": {
@@ -802,7 +802,7 @@
       {
         "id": "416",
         "name": "CWE-416: Use After Free",
-        "count": 12931,
+        "count": 12932,
         "description": "Use After Free"
       },
       {
@@ -812,7 +812,7 @@
         "description": "Buffer Overflow"
       }
     ],
-    "total_cves_with_cwe": 301359,
+    "total_cves_with_cwe": 301361,
     "total_unique_cwes": 70
   },
   "cna_analysis": {
@@ -946,12 +946,12 @@
       {
         "name": "Patchstack",
         "assigner_org_id": "21595511-bba5-4825-b968-b78d1f9984a3",
-        "count": 21075,
+        "count": 21086,
         "years_active": 6,
         "first_cve_year": 2021,
         "last_cve_year": 2026,
         "first_cve_date": "2021-09-09T11:18:20.862Z",
-        "last_cve_date": "2026-12-18T19:00:15.897Z",
+        "last_cve_date": "2026-12-19T09:09:44.733Z",
         "days_since_last_cve": 0,
         "activity_status": "Active",
         "is_official": true,
@@ -963,7 +963,7 @@
           "2021": 30,
           "2023": 2146,
           "2024": 4564,
-          "2026": 6948,
+          "2026": 6959,
           "2025": 7006
         },
         "years_active_list": [
@@ -1147,12 +1147,12 @@
       {
         "name": "Wordfence",
         "assigner_org_id": "b15e7b5b-3da4-40ae-a43c-f7aa60e62599",
-        "count": 13043,
+        "count": 13044,
         "years_active": 6,
         "first_cve_year": 2021,
         "last_cve_year": 2026,
         "first_cve_date": "2021-07-07T12:20:58.388Z",
-        "last_cve_date": "2026-12-18T04:40:51.752Z",
+        "last_cve_date": "2026-12-19T08:25:40.685Z",
         "days_since_last_cve": 0,
         "activity_status": "Active",
         "is_official": true,
@@ -1163,7 +1163,7 @@
           "2025": 3450,
           "2024": 3524,
           "2023": 879,
-          "2026": 4867,
+          "2026": 4868,
           "2021": 154,
           "2022": 169
         },
@@ -1283,7 +1283,7 @@
         "last_cve_year": 2026,
         "first_cve_date": "2011-05-16T17:00:00.000Z",
         "last_cve_date": "2026-12-18T01:27:15.901Z",
-        "days_since_last_cve": 0,
+        "days_since_last_cve": 1,
         "activity_status": "Active",
         "is_official": true,
         "cna_types": [
@@ -1470,7 +1470,7 @@
         "last_cve_year": 2026,
         "first_cve_date": "2021-03-18T14:57:47.000Z",
         "last_cve_date": "2026-12-12T06:00:08.772Z",
-        "days_since_last_cve": 6,
+        "days_since_last_cve": 7,
         "activity_status": "Active",
         "is_official": true,
         "cna_types": [
@@ -1546,7 +1546,7 @@
         "last_cve_year": 2026,
         "first_cve_date": "2012-05-09T10:00:00.000Z",
         "last_cve_date": "2026-12-18T01:41:33.684Z",
-        "days_since_last_cve": 0,
+        "days_since_last_cve": 1,
         "activity_status": "Active",
         "is_official": true,
         "cna_types": [
@@ -1714,7 +1714,7 @@
         "last_cve_year": 2026,
         "first_cve_date": "2010-06-25T18:00:00.000Z",
         "last_cve_date": "2026-12-18T01:32:55.901Z",
-        "days_since_last_cve": 0,
+        "days_since_last_cve": 1,
         "activity_status": "Active",
         "is_official": true,
         "cna_types": [
@@ -4331,13 +4331,19 @@
         "date": "2026-12-17",
         "value": 825,
         "avg_cvss": 6.7,
-        "cvss_count": 702
+        "cvss_count": 703
       },
       {
         "date": "2026-12-18",
         "value": 593,
         "avg_cvss": 6.9,
-        "cvss_count": 480
+        "cvss_count": 481
+      },
+      {
+        "date": "2026-12-19",
+        "value": 8,
+        "avg_cvss": 7.3,
+        "cvss_count": 7
       }
     ]
   }
