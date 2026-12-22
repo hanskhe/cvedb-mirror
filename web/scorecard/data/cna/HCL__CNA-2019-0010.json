@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "HCL",
-    "total_cves": 196,
-    "total_cves_scored": 196,
+    "total_cves": 197,
+    "total_cves_scored": 197,
     "organizationName": "HCL Software",
     "scope": "All HCL products only.",
     "advisories": [
@@ -33,14 +33,14 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 319,
-  "active_cna_count": 394,
-  "percentile": 19.3,
+  "rank": 321,
+  "active_cna_count": 396,
+  "percentile": 19.2,
   "cna_scoring": [
     {
-      "total_cves": 196,
-      "total_cves_scored": 196,
-      "recent_cves_count": 196,
+      "total_cves": 197,
+      "total_cves_scored": 197,
+      "recent_cves_count": 197,
       "overall_average_score": 79.39,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 14.39,
@@ -48,7 +48,7 @@
       "average_severity_context": 15.0,
       "average_patchinfo": 0.0,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 95.92,
+      "percent_root_cause_analysis": 95.94,
       "percent_software_identification": 0.0,
       "percent_severity_and_impact": 100.0,
       "percent_patchinfo": 0.0,
@@ -699,6 +699,19 @@
       "cveId": "CVE-2026-140914",
       "assigningCna": "HCL",
       "datePublished": "2026-12-16",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-140948",
+      "assigningCna": "HCL",
+      "datePublished": "2026-12-21",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
