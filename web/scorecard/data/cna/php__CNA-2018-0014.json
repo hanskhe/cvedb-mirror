@@ -4,7 +4,7 @@
     "total_cves": 48,
     "total_cves_scored": 48,
     "organizationName": "PHP Group",
-    "scope": "Vulnerabilities in PHP code (code in <a href='https://github.com/php/php-src' target='_blank'>https://github.com/php/php-src</a>) only.",
+    "scope": "Vulnerabilities in software actively maintained by the PHP project (<a href='https://github.com/php/)' target='_blank'>https://github.com/php/</a>). Third-party PECL extensions, Composer packages, and php.net web infrastructure are out of scope.",
     "advisories": [
       {
         "label": "Advisories",
@@ -35,8 +35,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 83,
-  "active_cna_count": 396,
-  "percentile": 79.3,
+  "active_cna_count": 395,
+  "percentile": 79.2,
   "cna_scoring": [
     {
       "total_cves": 48,
@@ -59,32 +59,6 @@
     }
   ],
   "recent_cves": [
-    {
-      "cveId": "CVE-2026-7260",
-      "assigningCna": "php",
-      "datePublished": "2026-07-30",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-92842",
-      "assigningCna": "php",
-      "datePublished": "2026-09-25",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
     {
       "cveId": "CVE-2026-150185",
       "assigningCna": "php",
@@ -191,6 +165,32 @@
     },
     {
       "cveId": "CVE-2026-93682",
+      "assigningCna": "php",
+      "datePublished": "2026-09-25",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-7260",
+      "assigningCna": "php",
+      "datePublished": "2026-07-30",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-92842",
       "assigningCna": "php",
       "datePublished": "2026-09-25",
       "totalCveScore": 80,
