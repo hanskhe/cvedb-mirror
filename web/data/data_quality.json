@@ -1,28 +1,28 @@
 {
   "stats": {
-    "total_cnas_in_analysis": 516,
+    "total_cnas_in_analysis": 517,
     "official_cna_registry_count": 586,
-    "exact_matches": 472,
+    "exact_matches": 473,
     "case_mismatches": 1,
     "org_name_matches": 6,
     "normalized_matches": 6,
     "partial_matches": 4,
     "unmatched": 27,
-    "exact_match_cves": 430567,
-    "case_mismatch_cves": 185,
-    "org_name_match_cves": 880,
-    "normalized_match_cves": 1764,
+    "exact_match_cves": 433407,
+    "case_mismatch_cves": 186,
+    "org_name_match_cves": 882,
+    "normalized_match_cves": 1781,
     "partial_match_cves": 115,
-    "unmatched_cves": 1262,
-    "exact_match_pct": 99.03,
-    "issues_pct": 0.97
+    "unmatched_cves": 1223,
+    "exact_match_pct": 99.04,
+    "issues_pct": 0.96
   },
   "exact_matches": [
     {
       "cna_name": "mitre",
-      "cve_count": 115783,
+      "cve_count": 115933,
       "kev_count": 349,
-      "epss_high_count": 1779,
+      "epss_high_count": 1781,
       "official_short_name": "mitre",
       "official_org_name": "MITRE Corporation",
       "official_id": "CNA-1999-0001",
@@ -31,8 +31,8 @@
     },
     {
       "cna_name": "GitHub_M",
-      "cve_count": 23986,
-      "kev_count": 50,
+      "cve_count": 24144,
+      "kev_count": 53,
       "epss_high_count": 195,
       "official_short_name": "GitHub_M",
       "official_org_name": "GitHub, Inc.",
@@ -42,7 +42,7 @@
     },
     {
       "cna_name": "Linux",
-      "cve_count": 21899,
+      "cve_count": 22206,
       "kev_count": 13,
       "epss_high_count": 6,
       "official_short_name": "Linux",
@@ -53,7 +53,7 @@
     },
     {
       "cna_name": "Patchstack",
-      "cve_count": 21412,
+      "cve_count": 21730,
       "kev_count": 0,
       "epss_high_count": 13,
       "official_short_name": "Patchstack",
@@ -64,7 +64,7 @@
     },
     {
       "cna_name": "VulDB",
-      "cve_count": 19650,
+      "cve_count": 19949,
       "kev_count": 6,
       "epss_high_count": 34,
       "official_short_name": "VulDB",
@@ -75,9 +75,9 @@
     },
     {
       "cna_name": "microsoft",
-      "cve_count": 18414,
+      "cve_count": 18415,
       "kev_count": 387,
-      "epss_high_count": 560,
+      "epss_high_count": 557,
       "official_short_name": "microsoft",
       "official_org_name": "Microsoft Corporation",
       "official_id": "CNA-2005-0005",
@@ -86,8 +86,8 @@
     },
     {
       "cna_name": "VulnCheck",
-      "cve_count": 16809,
-      "kev_count": 20,
+      "cve_count": 17715,
+      "kev_count": 21,
       "epss_high_count": 42,
       "official_short_name": "VulnCheck",
       "official_org_name": "VulnCheck",
@@ -99,7 +99,7 @@
       "cna_name": "oracle",
       "cve_count": 13136,
       "kev_count": 44,
-      "epss_high_count": 118,
+      "epss_high_count": 117,
       "official_short_name": "oracle",
       "official_org_name": "Oracle",
       "official_id": "CNA-2008-0001",
@@ -119,7 +119,7 @@
     },
     {
       "cna_name": "redhat",
-      "cve_count": 12673,
+      "cve_count": 12701,
       "kev_count": 34,
       "epss_high_count": 187,
       "official_short_name": "redhat",
@@ -174,9 +174,9 @@
     },
     {
       "cna_name": "WPScan",
-      "cve_count": 6955,
+      "cve_count": 7009,
       "kev_count": 2,
-      "epss_high_count": 37,
+      "epss_high_count": 38,
       "official_short_name": "WPScan",
       "official_org_name": "WPScan",
       "official_id": "CNA-2021-0002",
@@ -218,9 +218,9 @@
     },
     {
       "cna_name": "apache",
-      "cve_count": 3818,
+      "cve_count": 3881,
       "kev_count": 39,
-      "epss_high_count": 189,
+      "epss_high_count": 188,
       "official_short_name": "apache",
       "official_org_name": "Apache Software Foundation",
       "official_id": "CNA-2016-0004",
@@ -251,8 +251,8 @@
     },
     {
       "cna_name": "jpcert",
-      "cve_count": 3348,
-      "kev_count": 9,
+      "cve_count": 3357,
+      "kev_count": 10,
       "epss_high_count": 10,
       "official_short_name": "jpcert",
       "official_org_name": "JPCERT/CC",
@@ -339,7 +339,7 @@
     },
     {
       "cna_name": "siemens",
-      "cve_count": 1906,
+      "cve_count": 1909,
       "kev_count": 1,
       "epss_high_count": 0,
       "official_short_name": "siemens",
@@ -371,6 +371,17 @@
       "confidence": "high"
     },
     {
+      "cna_name": "GitLab",
+      "cve_count": 1669,
+      "kev_count": 7,
+      "epss_high_count": 26,
+      "official_short_name": "GitLab",
+      "official_org_name": "GitLab Inc.",
+      "official_id": "CNA-2020-0018",
+      "match_type": "exact_short",
+      "confidence": "high"
+    },
+    {
       "cna_name": "sap",
       "cve_count": 1662,
       "kev_count": 10,
@@ -378,17 +389,6 @@
       "official_short_name": "sap",
       "official_org_name": "SAP SE",
       "official_id": "CNA-2017-0038",
-      "match_type": "exact_short",
-      "confidence": "high"
-    },
-    {
-      "cna_name": "GitLab",
-      "cve_count": 1647,
-      "kev_count": 7,
-      "epss_high_count": 26,
-      "official_short_name": "GitLab",
-      "official_org_name": "GitLab Inc.",
-      "official_id": "CNA-2020-0018",
       "match_type": "exact_short",
       "confidence": "high"
     },
@@ -427,7 +427,7 @@
     },
     {
       "cna_name": "MediaTek",
-      "cve_count": 1194,
+      "cve_count": 1197,
       "kev_count": 0,
       "epss_high_count": 0,
       "official_short_name": "MediaTek",
@@ -461,7 +461,7 @@
     {
       "cna_name": "vmware",
       "cve_count": 1051,
-      "kev_count": 35,
+      "kev_count": 36,
       "epss_high_count": 32,
       "official_short_name": "vmware",
       "official_org_name": "VMware by Broadcom",
@@ -470,13 +470,35 @@
       "confidence": "high"
     },
     {
+      "cna_name": "Joomla",
+      "cve_count": 1009,
+      "kev_count": 6,
+      "epss_high_count": 8,
+      "official_short_name": "Joomla",
+      "official_org_name": "Joomla! Project",
+      "official_id": "CNA-2020-0036",
+      "match_type": "exact_short",
+      "confidence": "high"
+    },
+    {
       "cna_name": "twcert",
-      "cve_count": 987,
+      "cve_count": 991,
       "kev_count": 3,
       "epss_high_count": 1,
       "official_short_name": "twcert",
       "official_org_name": "TWCERT/CC",
       "official_id": "CNA-2018-0012",
+      "match_type": "exact_short",
+      "confidence": "high"
+    },
+    {
+      "cna_name": "TR-CERT",
+      "cve_count": 973,
+      "kev_count": 0,
+      "epss_high_count": 0,
+      "official_short_name": "TR-CERT",
+      "official_org_name": "TR-CERT (Computer Emergency Response Team of the Republic of T\u00fcrkiye)",
+      "official_id": "CNA-2021-0034",
       "match_type": "exact_short",
       "confidence": "high"
     },
@@ -492,24 +514,13 @@
       "confidence": "high"
     },
     {
-      "cna_name": "TR-CERT",
-      "cve_count": 963,
+      "cna_name": "CPANSec",
+      "cve_count": 875,
       "kev_count": 0,
       "epss_high_count": 0,
-      "official_short_name": "TR-CERT",
-      "official_org_name": "TR-CERT (Computer Emergency Response Team of the Republic of T\u00fcrkiye)",
-      "official_id": "CNA-2021-0034",
-      "match_type": "exact_short",
-      "confidence": "high"
-    },
-    {
-      "cna_name": "Joomla",
-      "cve_count": 952,
-      "kev_count": 6,
-      "epss_high_count": 8,
-      "official_short_name": "Joomla",
-      "official_org_name": "Joomla! Project",
-      "official_id": "CNA-2020-0036",
+      "official_short_name": "CPANSec",
+      "official_org_name": "CPAN Security Group",
+      "official_id": "CNA-2025-0012",
       "match_type": "exact_short",
       "confidence": "high"
     },
@@ -556,23 +567,12 @@
       "official_id": "CNA-2020-0010",
       "match_type": "exact_short",
       "confidence": "high"
-    },
-    {
-      "cna_name": "schneider",
-      "cve_count": 741,
-      "kev_count": 1,
-      "epss_high_count": 3,
-      "official_short_name": "schneider",
-      "official_org_name": "Schneider Electric",
-      "official_id": "CNA-2017-0009",
-      "match_type": "exact_short",
-      "confidence": "high"
     }
   ],
   "case_mismatches": [
     {
       "cna_name": "JFROG",
-      "cve_count": 185,
+      "cve_count": 186,
       "kev_count": 5,
       "epss_high_count": 6,
       "official_short_name": "JFrog",
@@ -585,7 +585,7 @@
   "org_name_matches": [
     {
       "cna_name": "Fluid Attacks",
-      "cve_count": 379,
+      "cve_count": 381,
       "kev_count": 1,
       "epss_high_count": 0,
       "official_short_name": "Fluid_Attacks",
@@ -674,6 +674,17 @@
       "confidence": "medium"
     },
     {
+      "cna_name": "ZUSO ART",
+      "cve_count": 66,
+      "kev_count": 0,
+      "epss_high_count": 0,
+      "official_short_name": "ZUSO_ART",
+      "official_org_name": "ZUSO Advanced Research Team (ZUSO ART)",
+      "official_id": "CNA-2022-0010",
+      "match_type": "normalized",
+      "confidence": "medium"
+    },
+    {
       "cna_name": "Ping Identity",
       "cve_count": 57,
       "kev_count": 1,
@@ -692,17 +703,6 @@
       "official_short_name": "WDC_PSIRT",
       "official_org_name": "Western Digital",
       "official_id": "CNA-2021-0051",
-      "match_type": "normalized",
-      "confidence": "medium"
-    },
-    {
-      "cna_name": "ZUSO ART",
-      "cve_count": 49,
-      "kev_count": 0,
-      "epss_high_count": 0,
-      "official_short_name": "ZUSO_ART",
-      "official_org_name": "ZUSO Advanced Research Team (ZUSO ART)",
-      "official_id": "CNA-2022-0010",
       "match_type": "normalized",
       "confidence": "medium"
     },
@@ -814,14 +814,6 @@
       "confidence": null
     },
     {
-      "cna_name": "rami.io",
-      "cve_count": 67,
-      "kev_count": 0,
-      "epss_high_count": 0,
-      "match_type": null,
-      "confidence": null
-    },
-    {
       "cna_name": "TV",
       "cve_count": 66,
       "kev_count": 0,
@@ -847,7 +839,7 @@
     },
     {
       "cna_name": "HITVAN",
-      "cve_count": 55,
+      "cve_count": 56,
       "kev_count": 2,
       "epss_high_count": 2,
       "match_type": null,
@@ -856,6 +848,14 @@
     {
       "cna_name": "F-SecureUS",
       "cve_count": 46,
+      "kev_count": 0,
+      "epss_high_count": 0,
+      "match_type": null,
+      "confidence": null
+    },
+    {
+      "cna_name": "PureStorage",
+      "cve_count": 27,
       "kev_count": 0,
       "epss_high_count": 0,
       "match_type": null,
@@ -950,7 +950,7 @@
       "confidence": null
     },
     {
-      "cna_name": "Cybellum",
+      "cna_name": "OpenBMC",
       "cve_count": 2,
       "kev_count": 0,
       "epss_high_count": 0,
@@ -958,7 +958,7 @@
       "confidence": null
     },
     {
-      "cna_name": "OpenBMC",
+      "cna_name": "Cybellum",
       "cve_count": 2,
       "kev_count": 0,
       "epss_high_count": 0,

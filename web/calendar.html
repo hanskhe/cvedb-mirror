@@ -12,7 +12,7 @@
 <meta name="format-detection" content="telephone=no">
 
 <meta property="og:title" content="CVEDB">
-<meta property="og:description" content="Counts and statistics for every CVE published from 1999 to 2026.">
+<meta property="og:description" content="Counts and statistics for every CVE published from 1999 to 2027.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hanskhe.github.io/cvedb-mirror">
 <meta property="og:image" content="https://hanskhe.github.io/cvedb-mirror/static/images/logo.png">
@@ -133,7 +133,7 @@ publisher can land on one day, so daily counts swing far more than yearly ones.<
       raw JSON at <code>hanskhe.github.io/cvedb-mirror/data/</code> &middot;
       <a href="https://github.com/hanskhe/cvedb-mirror" rel="noopener">source</a> &middot;
       mirror of <a href="https://github.com/cvedb/cvedb.github.io" rel="noopener">CVEDB</a>
-      &middot; &copy; 2026
+      &middot; &copy; 2027
     </div>
   </div>
 </footer>
@@ -143,7 +143,7 @@ publisher can land on one day, so daily counts swing far more than yearly ones.<
 <script>
 CVE.page(async (S) => {
   const { fmt, chart, el } = CVE;
-  const YR = 2026;
+  const YR = 2027;
   const cal = await CVE.json('calendar_analysis.json');
   const all = (cal.daily_data || []).slice().sort((a, b) => a.date.localeCompare(b.date));
   const yearsAvail = [...new Set(all.map(d => d.date.slice(0, 4)))].sort().reverse().slice(0, 6);

@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Year-over-year change &mdash; CVEDB</title>
 
-<meta name="description" content="How CVE publication counts changed from one year to the next, 1999 to 2026.">
+<meta name="description" content="How CVE publication counts changed from one year to the next, 1999 to 2027.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1116">
 <meta name="apple-mobile-web-app-title" content="CVEDB">
 <meta name="format-detection" content="telephone=no">
 
 <meta property="og:title" content="CVEDB">
-<meta property="og:description" content="Counts and statistics for every CVE published from 1999 to 2026.">
+<meta property="og:description" content="Counts and statistics for every CVE published from 1999 to 2027.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hanskhe.github.io/cvedb-mirror">
 <meta property="og:image" content="https://hanskhe.github.io/cvedb-mirror/static/images/logo.png">
@@ -75,10 +75,10 @@
 
 <div class="ph">
   <h1>Year-over-year change</h1>
-  <span class="note">1999&ndash;2026</span>
+  <span class="note">1999&ndash;2027</span>
 </div>
 <p class="lede">The same counts as <a href="years.html" style="color:var(--accent)">Years</a>,
-expressed as change. 2026 is partial, so it is shown against both the same point
+expressed as change. 2027 is partial, so it is shown against both the same point
 last year and last year's completed total &mdash; those answer different questions.</p>
 
 <div class="grid" id="tiles"></div>
@@ -137,7 +137,7 @@ last year and last year's completed total &mdash; those answer different questio
       raw JSON at <code>hanskhe.github.io/cvedb-mirror/data/</code> &middot;
       <a href="https://github.com/hanskhe/cvedb-mirror" rel="noopener">source</a> &middot;
       mirror of <a href="https://github.com/cvedb/cvedb.github.io" rel="noopener">CVEDB</a>
-      &middot; &copy; 2026
+      &middot; &copy; 2027
     </div>
   </div>
 </footer>
@@ -147,7 +147,7 @@ last year and last year's completed total &mdash; those answer different questio
 <script>
 CVE.page(async (S) => {
   const { fmt, chart, el, table } = CVE;
-  const YR = 2026;
+  const YR = 2027;
   const g = await CVE.json('growth_analysis.json');
   const data = g.growth_data || [];
   const cur = data.find(d => d.is_ytd) || data[data.length - 1] || {};

@@ -12,7 +12,7 @@
 <meta name="format-detection" content="telephone=no">
 
 <meta property="og:title" content="CVEDB">
-<meta property="og:description" content="Counts and statistics for every CVE published from 1999 to 2026.">
+<meta property="og:description" content="Counts and statistics for every CVE published from 1999 to 2027.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hanskhe.github.io/cvedb-mirror">
 <meta property="og:image" content="https://hanskhe.github.io/cvedb-mirror/static/images/logo.png">
@@ -138,7 +138,7 @@ and how well their names line up with the official registry.</p>
       raw JSON at <code>hanskhe.github.io/cvedb-mirror/data/</code> &middot;
       <a href="https://github.com/hanskhe/cvedb-mirror" rel="noopener">source</a> &middot;
       mirror of <a href="https://github.com/cvedb/cvedb.github.io" rel="noopener">CVEDB</a>
-      &middot; &copy; 2026
+      &middot; &copy; 2027
     </div>
   </div>
 </footer>
@@ -148,7 +148,7 @@ and how well their names line up with the official registry.</p>
 <script>
 CVE.page(async () => {
   const { fmt, chart, el } = CVE;
-  const YR = 2026;
+  const YR = 2027;
   const d = await CVE.json('cna_analysis.json');
   const list = d.cna_list || [];
   const total = list.reduce((s, c) => s + c.count, 0);
