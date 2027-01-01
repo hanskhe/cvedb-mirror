@@ -1,187 +1,9 @@
 {
   "chunkIndex": 7,
   "startIndex": 350,
-  "endIndex": 394,
-  "count": 44,
+  "endIndex": 392,
+  "count": 42,
   "items": [
-    {
-      "shortName": "vmware",
-      "detailFile": "vmware__CNA-2016-0025.json",
-      "organizationName": "VMware by Broadcom",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 350,
-      "active_cna_count": 394,
-      "percentile": 11.4,
-      "total_cves": 291,
-      "recent_cves": 291,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 73.83,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 65.98,
-        "software_identification": 0.69,
-        "severity_and_impact": 92.44,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "VMware, Spring, and Cloud Foundry issues only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.broadcom.com/support/vmware-security-advisories"
-        }
-      ],
-      "officialCnaID": "CNA-2016-0025",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.broadcom.com/support/vmware-services/security-response"
-        }
-      ]
-    },
-    {
-      "shortName": "Gitea",
-      "detailFile": "Gitea__CNA-2023-0039.json",
-      "organizationName": "Gitea Limited",
-      "cnaType": "Open Source",
-      "cnaTypes": [
-        "Open Source",
-        "Vendor"
-      ],
-      "rank": 352,
-      "active_cna_count": 394,
-      "percentile": 10.9,
-      "total_cves": 227,
-      "recent_cves": 227,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 72.53,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 89.87,
-        "software_identification": 0.0,
-        "severity_and_impact": 7.49,
-        "patchinfo": 79.3
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Gitea issues only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://about.gitea.com/security/"
-        }
-      ],
-      "officialCnaID": "CNA-2023-0039",
-      "country": "China",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://github.com/go-gitea/gitea/blob/main/SECURITY.md"
-        }
-      ]
-    },
-    {
-      "shortName": "cloudflare",
-      "detailFile": "cloudflare__CNA-2018-0003.json",
-      "organizationName": "Cloudflare, Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 353,
-      "active_cna_count": 394,
-      "percentile": 10.7,
-      "total_cves": 8,
-      "recent_cves": 8,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 72.5,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 50.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "All Cloudflare products, projects hosted at <a href='https://github.com/cloudflare/' target='_blank'>https://github.com/cloudflare/</a>, and any vulnerabilities discovered by Cloudflare that are not in another CNA’s scope.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://hackerone.com/cloudflare/hacktivity"
-        }
-      ],
-      "officialCnaID": "CNA-2018-0003",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.cloudflare.com/disclosure/"
-        }
-      ]
-    },
-    {
-      "shortName": "Infoblox",
-      "detailFile": "Infoblox__CNA-2026-0070.json",
-      "organizationName": "Infoblox Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 353,
-      "active_cna_count": 394,
-      "percentile": 10.7,
-      "total_cves": 2,
-      "recent_cves": 2,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 72.5,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 50.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "All Infoblox products found at <a href='https://www.infoblox.com/products/' target='_blank'>https://www.infoblox.com/products/</a>.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://support.infoblox.com/s/article/2899"
-        }
-      ],
-      "officialCnaID": "CNA-2026-0070",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.infoblox.com/company/legal/vulnerability-responsible-disclosure-policy/"
-        }
-      ]
-    },
     {
       "shortName": "symantec",
       "detailFile": "symantec__CNA-2012-0003.json",
@@ -191,9 +13,9 @@
         "Vendor",
         "Researcher"
       ],
-      "rank": 353,
-      "active_cna_count": 394,
-      "percentile": 10.7,
+      "rank": 350,
+      "active_cna_count": 392,
+      "percentile": 11.0,
       "total_cves": 6,
       "recent_cves": 6,
       "is_active": true,
@@ -228,6 +50,50 @@
       ]
     },
     {
+      "shortName": "cloudflare",
+      "detailFile": "cloudflare__CNA-2018-0003.json",
+      "organizationName": "Cloudflare, Inc.",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 350,
+      "active_cna_count": 392,
+      "percentile": 11.0,
+      "total_cves": 8,
+      "recent_cves": 8,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 72.5,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 50.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "All Cloudflare products, projects hosted at <a href='https://github.com/cloudflare/' target='_blank'>https://github.com/cloudflare/</a>, and any vulnerabilities discovered by Cloudflare that are not in another CNA’s scope.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://hackerone.com/cloudflare/hacktivity"
+        }
+      ],
+      "officialCnaID": "CNA-2018-0003",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.cloudflare.com/disclosure/"
+        }
+      ]
+    },
+    {
       "shortName": "CPANSec",
       "detailFile": "CPANSec__CNA-2025-0012.json",
       "organizationName": "CPAN Security Group",
@@ -235,19 +101,19 @@
       "cnaTypes": [
         "Open Source"
       ],
-      "rank": 356,
-      "active_cna_count": 394,
-      "percentile": 9.9,
-      "total_cves": 643,
-      "recent_cves": 643,
+      "rank": 353,
+      "active_cna_count": 392,
+      "percentile": 10.2,
+      "total_cves": 676,
+      "recent_cves": 676,
       "is_active": true,
       "scores": {
-        "overall_average_score": 71.99,
+        "overall_average_score": 72.18,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 99.84,
+        "root_cause_analysis": 99.85,
         "software_identification": 0.0,
         "severity_and_impact": 0.0,
-        "patchinfo": 70.14
+        "patchinfo": 72.04
       },
       "trend": {
         "direction": "steady",
@@ -280,19 +146,19 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 357,
-      "active_cna_count": 394,
-      "percentile": 9.6,
-      "total_cves": 1774,
-      "recent_cves": 1774,
+      "rank": 354,
+      "active_cna_count": 392,
+      "percentile": 9.9,
+      "total_cves": 1760,
+      "recent_cves": 1760,
       "is_active": true,
       "scores": {
-        "overall_average_score": 71.33,
+        "overall_average_score": 71.38,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 96.39,
-        "software_identification": 1.47,
-        "severity_and_impact": 30.5,
-        "patchinfo": 21.53
+        "root_cause_analysis": 96.42,
+        "software_identification": 1.48,
+        "severity_and_impact": 30.62,
+        "patchinfo": 21.7
       },
       "trend": {
         "direction": "steady",
@@ -317,6 +183,52 @@
       ]
     },
     {
+      "shortName": "SN",
+      "detailFile": "SN__CNA-2023-0012.json",
+      "organizationName": "ServiceNow",
+      "cnaType": "Hosted Service",
+      "cnaTypes": [
+        "Hosted Service",
+        "Researcher",
+        "Vendor"
+      ],
+      "rank": 355,
+      "active_cna_count": 392,
+      "percentile": 9.7,
+      "total_cves": 18,
+      "recent_cves": 18,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 70.83,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 38.89,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "All ServiceNow products (supported products and end-of-life/end-of-service products), as well as vulnerabilities in third-party software discovered by ServiceNow that are not in another CNA’s scope.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1226057"
+        }
+      ],
+      "officialCnaID": "CNA-2023-0012",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.servicenow.com/company/trust/privacy/responsible-disclosure.html"
+        }
+      ]
+    },
+    {
       "shortName": "netapp",
       "detailFile": "netapp__CNA-2017-0035.json",
       "organizationName": "NetApp, Inc.",
@@ -324,8 +236,8 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 358,
-      "active_cna_count": 394,
+      "rank": 356,
+      "active_cna_count": 392,
       "percentile": 9.4,
       "total_cves": 9,
       "recent_cves": 9,
@@ -368,9 +280,9 @@
       "cnaTypes": [
         "Open Source"
       ],
-      "rank": 359,
-      "active_cna_count": 394,
-      "percentile": 9.1,
+      "rank": 357,
+      "active_cna_count": 392,
+      "percentile": 9.2,
       "total_cves": 10,
       "recent_cves": 10,
       "is_active": true,
@@ -405,50 +317,6 @@
       ]
     },
     {
-      "shortName": "NetScaler",
-      "detailFile": "NetScaler__CNA-2025-0061.json",
-      "organizationName": "NetScaler",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 360,
-      "active_cna_count": 394,
-      "percentile": 8.9,
-      "total_cves": 61,
-      "recent_cves": 61,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 67.46,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 16.39,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "NetScaler issues only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://support.citrix.com/support-home/topic-article-list?trendingCategory=20&trendingTopicName=Security%20Bulletin"
-        }
-      ],
-      "officialCnaID": "CNA-2025-0061",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.cloud.com/trust-center/product-security/vulnerability-response"
-        }
-      ]
-    },
-    {
       "shortName": "atlassian",
       "detailFile": "atlassian__CNA-2017-0015.json",
       "organizationName": "Atlassian",
@@ -457,9 +325,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 361,
-      "active_cna_count": 394,
-      "percentile": 8.6,
+      "rank": 358,
+      "active_cna_count": 392,
+      "percentile": 8.9,
       "total_cves": 34,
       "recent_cves": 34,
       "is_active": true,
@@ -503,9 +371,9 @@
         "Open Source",
         "Researcher"
       ],
-      "rank": 362,
-      "active_cna_count": 394,
-      "percentile": 8.4,
+      "rank": 359,
+      "active_cna_count": 392,
+      "percentile": 8.7,
       "total_cves": 32,
       "recent_cves": 32,
       "is_active": true,
@@ -540,6 +408,50 @@
       ]
     },
     {
+      "shortName": "NetScaler",
+      "detailFile": "NetScaler__CNA-2025-0061.json",
+      "organizationName": "NetScaler",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 360,
+      "active_cna_count": 392,
+      "percentile": 8.4,
+      "total_cves": 55,
+      "recent_cves": 55,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 66.91,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 12.73,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "NetScaler issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://support.citrix.com/support-home/topic-article-list?trendingCategory=20&trendingTopicName=Security%20Bulletin"
+        }
+      ],
+      "officialCnaID": "CNA-2025-0061",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.cloud.com/trust-center/product-security/vulnerability-response"
+        }
+      ]
+    },
+    {
       "shortName": "hpe",
       "detailFile": "hpe__CNA-2016-0003.json",
       "organizationName": "Hewlett Packard Enterprise (HPE)",
@@ -547,9 +459,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 363,
-      "active_cna_count": 394,
-      "percentile": 8.1,
+      "rank": 361,
+      "active_cna_count": 392,
+      "percentile": 8.2,
       "total_cves": 452,
       "recent_cves": 452,
       "is_active": true,
@@ -592,18 +504,18 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 364,
-      "active_cna_count": 394,
+      "rank": 362,
+      "active_cna_count": 392,
       "percentile": 7.9,
-      "total_cves": 2677,
-      "recent_cves": 2677,
+      "total_cves": 2633,
+      "recent_cves": 2633,
       "is_active": true,
       "scores": {
-        "overall_average_score": 66.3,
+        "overall_average_score": 66.27,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 99.96,
         "software_identification": 0.0,
-        "severity_and_impact": 8.67,
+        "severity_and_impact": 8.51,
         "patchinfo": 0.04
       },
       "trend": {
@@ -637,6 +549,50 @@
       ]
     },
     {
+      "shortName": "mitre",
+      "detailFile": "mitre__CNA-1999-0001.json",
+      "organizationName": "MITRE Corporation",
+      "cnaType": "Unknown",
+      "cnaTypes": [
+        "Unknown"
+      ],
+      "rank": 363,
+      "active_cna_count": 392,
+      "percentile": 7.7,
+      "total_cves": 1815,
+      "recent_cves": 1815,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 66.05,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 40.83,
+        "software_identification": 25.79,
+        "severity_and_impact": 43.75,
+        "patchinfo": 7.82
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "<strong>Top-Level Root Hierarchy:</strong> Roots, CNA-LRs, and CNAs formally assigned to the MITRE TL-Root hierarchy, including global, cross-sector, and other participants assigned through CVE Program processes.<br/><strong>CNA-LR Scope:</strong> All vulnerabilities, and Open Source software product vulnerabilities, not already covered by a CNA listed on this website.",
+      "advisories": [
+        {
+          "label": "N/A",
+          "url": ""
+        }
+      ],
+      "officialCnaID": "CNA-1999-0001",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "N/A",
+          "language": "",
+          "url": ""
+        }
+      ]
+    },
+    {
       "shortName": "hikvision",
       "detailFile": "hikvision__CNA-2018-0002.json",
       "organizationName": "Hangzhou Hikvision Digital Technology Co., Ltd.",
@@ -644,9 +600,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 365,
-      "active_cna_count": 394,
-      "percentile": 7.6,
+      "rank": 364,
+      "active_cna_count": 392,
+      "percentile": 7.4,
       "total_cves": 15,
       "recent_cves": 15,
       "is_active": true,
@@ -690,9 +646,9 @@
         "Hosted Service",
         "Open Source"
       ],
-      "rank": 366,
-      "active_cna_count": 394,
-      "percentile": 7.4,
+      "rank": 365,
+      "active_cna_count": 392,
+      "percentile": 7.1,
       "total_cves": 31,
       "recent_cves": 31,
       "is_active": true,
@@ -734,9 +690,9 @@
       "cnaTypes": [
         "CERT"
       ],
-      "rank": 367,
-      "active_cna_count": 394,
-      "percentile": 7.1,
+      "rank": 366,
+      "active_cna_count": 392,
+      "percentile": 6.9,
       "total_cves": 62,
       "recent_cves": 62,
       "is_active": true,
@@ -771,362 +727,6 @@
       ]
     },
     {
-      "shortName": "sonicwall",
-      "detailFile": "sonicwall__CNA-2018-0004.json",
-      "organizationName": "SonicWall, Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 368,
-      "active_cna_count": 394,
-      "percentile": 6.9,
-      "total_cves": 38,
-      "recent_cves": 38,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "SonicWall issues only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://psirt.global.sonicwall.com/vuln-list"
-        }
-      ],
-      "officialCnaID": "CNA-2018-0004",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://psirt.global.sonicwall.com/vuln-policy"
-        }
-      ]
-    },
-    {
-      "shortName": "Go",
-      "detailFile": "Go__CNA-2022-0008.json",
-      "organizationName": "Go Project",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 368,
-      "active_cna_count": 394,
-      "percentile": 6.9,
-      "total_cves": 54,
-      "recent_cves": 54,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities in software published by the Go Project (including the Go standard library, Go toolchain, and the golang.org modules) and publicly disclosed vulnerabilities in publicly importable packages in the Go ecosystem, unless covered by another CNA’s scope.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://pkg.go.dev/vuln/list"
-        }
-      ],
-      "officialCnaID": "CNA-2022-0008",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://go.dev/security"
-        }
-      ]
-    },
-    {
-      "shortName": "curl",
-      "detailFile": "curl__CNA-2024-0006.json",
-      "organizationName": "curl",
-      "cnaType": "Open Source",
-      "cnaTypes": [
-        "Open Source"
-      ],
-      "rank": 368,
-      "active_cna_count": 394,
-      "percentile": 6.9,
-      "total_cves": 69,
-      "recent_cves": 69,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "All products made and managed by the curl project. This includes curl, libcurl, and trurl.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://curl.se/docs/security.html"
-        }
-      ],
-      "officialCnaID": "CNA-2024-0006",
-      "country": "Sweden",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://curl.se/dev/vuln-disclosure.html"
-        }
-      ]
-    },
-    {
-      "shortName": "TECNOMobile",
-      "detailFile": "TECNOMobile__CNA-2024-0020.json",
-      "organizationName": "TECNO Mobile Limited",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 368,
-      "active_cna_count": 394,
-      "percentile": 6.9,
-      "total_cves": 1,
-      "recent_cves": 1,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities in TECNO products and services only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://security.tecno.com/SRC/blog"
-        }
-      ],
-      "officialCnaID": "CNA-2024-0020",
-      "country": "China",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://security.tecno.com"
-        }
-      ]
-    },
-    {
-      "shortName": "imaginationtech",
-      "detailFile": "imaginationtech__CNA-2024-0051.json",
-      "organizationName": "Imagination Technologies",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 368,
-      "active_cna_count": 394,
-      "percentile": 6.9,
-      "total_cves": 32,
-      "recent_cves": 32,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Imagination Technologies branded products and technologies and Imagination Technologies (IMG) managed open source projects.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.imaginationtech.com/gpu-driver-vulnerabilities/"
-        }
-      ],
-      "officialCnaID": "CNA-2024-0051",
-      "country": "UK",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.imaginationtech.com/product-security-policy/"
-        }
-      ]
-    },
-    {
-      "shortName": "OAI",
-      "detailFile": "OAI__CNA-2026-0026.json",
-      "organizationName": "OpenAI",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "AI Researcher (Frontier AI Researcher CVE Numbering Authorities (CNAs) Pilot)"
-      ],
-      "rank": 368,
-      "active_cna_count": 394,
-      "percentile": 6.9,
-      "total_cves": 9,
-      "recent_cves": 9,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "<strong>CNA Scope:</strong> Vulnerabilities in OpenAI installed software including desktop apps, mobile apps, and SDKs only.<br/><br/><strong><a href='/Resources/Roles/Cnas/FrontierAiResearcherCNAsPilot.pdf' target='_blank'>Frontier AI Researcher CVE Numbering Authorities (CNAs) Pilot</a> Scope:</strong> Vulnerabilities discovered by OpenAI that are not within another CNA’s scope.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://trust.openai.com/"
-        }
-      ],
-      "officialCnaID": "CNA-2026-0026",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://openai.com/policies/openai-cve-assignment-policy/"
-        }
-      ]
-    },
-    {
-      "shortName": "freebsd",
-      "detailFile": "freebsd__CNA-2005-0004.json",
-      "organizationName": "FreeBSD",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 368,
-      "active_cna_count": 394,
-      "percentile": 6.9,
-      "total_cves": 45,
-      "recent_cves": 45,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Primarily FreeBSD issues only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.freebsd.org/"
-        }
-      ],
-      "officialCnaID": "CNA-2005-0004",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.freebsd.org/security/"
-        }
-      ]
-    },
-    {
-      "shortName": "naver",
-      "detailFile": "naver__CNA-2018-0007.json",
-      "organizationName": "Naver Corporation",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 368,
-      "active_cna_count": 394,
-      "percentile": 6.9,
-      "total_cves": 2,
-      "recent_cves": 2,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Naver products only, except Line products.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://cve.naver.com/"
-        }
-      ],
-      "officialCnaID": "CNA-2018-0007",
-      "country": "South Korea",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://cve.naver.com/"
-        }
-      ]
-    },
-    {
       "shortName": "samsungsemiconductor",
       "detailFile": "samsungsemiconductor__CNA-2026-0081.json",
       "organizationName": "Samsung Semiconductor",
@@ -1135,11 +735,11 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 368,
-      "active_cna_count": 394,
-      "percentile": 6.9,
-      "total_cves": 42,
-      "recent_cves": 42,
+      "rank": 367,
+      "active_cna_count": 392,
+      "percentile": 6.6,
+      "total_cves": 37,
+      "recent_cves": 37,
       "is_active": true,
       "scores": {
         "overall_average_score": 65.0,
@@ -1172,50 +772,6 @@
       ]
     },
     {
-      "shortName": "MediaTek",
-      "detailFile": "MediaTek__CNA-2021-0043.json",
-      "organizationName": "MediaTek, Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 368,
-      "active_cna_count": 394,
-      "percentile": 6.9,
-      "total_cves": 226,
-      "recent_cves": 226,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 65.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "MediaTek product issues only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.mediatek.com/product-security-bulletin"
-        }
-      ],
-      "officialCnaID": "CNA-2021-0043",
-      "country": "Taiwan",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "English",
-          "url": "https://www.mediatek.com/vulnerability-disclosure-policy"
-        }
-      ]
-    },
-    {
       "shortName": "Ciena",
       "detailFile": "Ciena__CNA-2023-0080.json",
       "organizationName": "Ciena Corporation",
@@ -1223,9 +779,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 368,
-      "active_cna_count": 394,
-      "percentile": 6.9,
+      "rank": 367,
+      "active_cna_count": 392,
+      "percentile": 6.6,
       "total_cves": 4,
       "recent_cves": 4,
       "is_active": true,
@@ -1260,6 +816,361 @@
       ]
     },
     {
+      "shortName": "OAI",
+      "detailFile": "OAI__CNA-2026-0026.json",
+      "organizationName": "OpenAI",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "AI Researcher (Frontier AI Researcher CVE Numbering Authorities (CNAs) Pilot)"
+      ],
+      "rank": 367,
+      "active_cna_count": 392,
+      "percentile": 6.6,
+      "total_cves": 9,
+      "recent_cves": 9,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "<strong>CNA Scope:</strong> Vulnerabilities in OpenAI installed software including desktop apps, mobile apps, and SDKs only.<br/><br/><strong><a href='/Resources/Roles/Cnas/FrontierAiResearcherCNAsPilot.pdf' target='_blank'>Frontier AI Researcher CVE Numbering Authorities (CNAs) Pilot</a> Scope:</strong> Vulnerabilities discovered by OpenAI that are not within another CNA’s scope.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://trust.openai.com/"
+        }
+      ],
+      "officialCnaID": "CNA-2026-0026",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://openai.com/policies/openai-cve-assignment-policy/"
+        }
+      ]
+    },
+    {
+      "shortName": "TECNOMobile",
+      "detailFile": "TECNOMobile__CNA-2024-0020.json",
+      "organizationName": "TECNO Mobile Limited",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 367,
+      "active_cna_count": 392,
+      "percentile": 6.6,
+      "total_cves": 1,
+      "recent_cves": 1,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Vulnerabilities in TECNO products and services only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://security.tecno.com/SRC/blog"
+        }
+      ],
+      "officialCnaID": "CNA-2024-0020",
+      "country": "China",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://security.tecno.com"
+        }
+      ]
+    },
+    {
+      "shortName": "MediaTek",
+      "detailFile": "MediaTek__CNA-2021-0043.json",
+      "organizationName": "MediaTek, Inc.",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 367,
+      "active_cna_count": 392,
+      "percentile": 6.6,
+      "total_cves": 238,
+      "recent_cves": 238,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "MediaTek product issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.mediatek.com/product-security-bulletin"
+        }
+      ],
+      "officialCnaID": "CNA-2021-0043",
+      "country": "Taiwan",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "English",
+          "url": "https://www.mediatek.com/vulnerability-disclosure-policy"
+        }
+      ]
+    },
+    {
+      "shortName": "imaginationtech",
+      "detailFile": "imaginationtech__CNA-2024-0051.json",
+      "organizationName": "Imagination Technologies",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 367,
+      "active_cna_count": 392,
+      "percentile": 6.6,
+      "total_cves": 32,
+      "recent_cves": 32,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Imagination Technologies branded products and technologies and Imagination Technologies (IMG) managed open source projects.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.imaginationtech.com/gpu-driver-vulnerabilities/"
+        }
+      ],
+      "officialCnaID": "CNA-2024-0051",
+      "country": "UK",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.imaginationtech.com/product-security-policy/"
+        }
+      ]
+    },
+    {
+      "shortName": "freebsd",
+      "detailFile": "freebsd__CNA-2005-0004.json",
+      "organizationName": "FreeBSD",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 367,
+      "active_cna_count": 392,
+      "percentile": 6.6,
+      "total_cves": 45,
+      "recent_cves": 45,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Primarily FreeBSD issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.freebsd.org/"
+        }
+      ],
+      "officialCnaID": "CNA-2005-0004",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.freebsd.org/security/"
+        }
+      ]
+    },
+    {
+      "shortName": "curl",
+      "detailFile": "curl__CNA-2024-0006.json",
+      "organizationName": "curl",
+      "cnaType": "Open Source",
+      "cnaTypes": [
+        "Open Source"
+      ],
+      "rank": 367,
+      "active_cna_count": 392,
+      "percentile": 6.6,
+      "total_cves": 69,
+      "recent_cves": 69,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "All products made and managed by the curl project. This includes curl, libcurl, and trurl.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://curl.se/docs/security.html"
+        }
+      ],
+      "officialCnaID": "CNA-2024-0006",
+      "country": "Sweden",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://curl.se/dev/vuln-disclosure.html"
+        }
+      ]
+    },
+    {
+      "shortName": "naver",
+      "detailFile": "naver__CNA-2018-0007.json",
+      "organizationName": "Naver Corporation",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 367,
+      "active_cna_count": 392,
+      "percentile": 6.6,
+      "total_cves": 2,
+      "recent_cves": 2,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Naver products only, except Line products.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://cve.naver.com/"
+        }
+      ],
+      "officialCnaID": "CNA-2018-0007",
+      "country": "South Korea",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://cve.naver.com/"
+        }
+      ]
+    },
+    {
+      "shortName": "sonicwall",
+      "detailFile": "sonicwall__CNA-2018-0004.json",
+      "organizationName": "SonicWall, Inc.",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 367,
+      "active_cna_count": 392,
+      "percentile": 6.6,
+      "total_cves": 38,
+      "recent_cves": 38,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "SonicWall issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://psirt.global.sonicwall.com/vuln-list"
+        }
+      ],
+      "officialCnaID": "CNA-2018-0004",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://psirt.global.sonicwall.com/vuln-policy"
+        }
+      ]
+    },
+    {
       "shortName": "Absolute",
       "detailFile": "Absolute__CNA-2021-0033.json",
       "organizationName": "Absolute Software",
@@ -1267,9 +1178,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 368,
-      "active_cna_count": 394,
-      "percentile": 6.9,
+      "rank": 367,
+      "active_cna_count": 392,
+      "percentile": 6.6,
       "total_cves": 25,
       "recent_cves": 25,
       "is_active": true,
@@ -1304,6 +1215,51 @@
       ]
     },
     {
+      "shortName": "Go",
+      "detailFile": "Go__CNA-2022-0008.json",
+      "organizationName": "Go Project",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 367,
+      "active_cna_count": 392,
+      "percentile": 6.6,
+      "total_cves": 54,
+      "recent_cves": 54,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 65.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Vulnerabilities in software published by the Go Project (including the Go standard library, Go toolchain, and the golang.org modules) and publicly disclosed vulnerabilities in publicly importable packages in the Go ecosystem, unless covered by another CNA’s scope.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://pkg.go.dev/vuln/list"
+        }
+      ],
+      "officialCnaID": "CNA-2022-0008",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://go.dev/security"
+        }
+      ]
+    },
+    {
       "shortName": "certcc",
       "detailFile": "certcc__CNA-2005-0002.json",
       "organizationName": "CERT/CC",
@@ -1311,9 +1267,9 @@
       "cnaTypes": [
         "CERT"
       ],
-      "rank": 380,
-      "active_cna_count": 394,
-      "percentile": 3.8,
+      "rank": 379,
+      "active_cna_count": 392,
+      "percentile": 3.6,
       "total_cves": 180,
       "recent_cves": 180,
       "is_active": true,
@@ -1356,9 +1312,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 381,
-      "active_cna_count": 394,
-      "percentile": 3.6,
+      "rank": 380,
+      "active_cna_count": 392,
+      "percentile": 3.3,
       "total_cves": 9682,
       "recent_cves": 9682,
       "is_active": true,
@@ -1393,50 +1349,6 @@
       ]
     },
     {
-      "shortName": "mitre",
-      "detailFile": "mitre__CNA-1999-0001.json",
-      "organizationName": "MITRE Corporation",
-      "cnaType": "Unknown",
-      "cnaTypes": [
-        "Unknown"
-      ],
-      "rank": 382,
-      "active_cna_count": 394,
-      "percentile": 3.3,
-      "total_cves": 1940,
-      "recent_cves": 1940,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 64.55,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 37.06,
-        "software_identification": 23.97,
-        "severity_and_impact": 39.79,
-        "patchinfo": 6.29
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "<strong>Top-Level Root Hierarchy:</strong> Roots, CNA-LRs, and CNAs formally assigned to the MITRE TL-Root hierarchy, including global, cross-sector, and other participants assigned through CVE Program processes.<br/><strong>CNA-LR Scope:</strong> All vulnerabilities, and Open Source software product vulnerabilities, not already covered by a CNA listed on this website.",
-      "advisories": [
-        {
-          "label": "N/A",
-          "url": ""
-        }
-      ],
-      "officialCnaID": "CNA-1999-0001",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "N/A",
-          "language": "",
-          "url": ""
-        }
-      ]
-    },
-    {
       "shortName": "drupal",
       "detailFile": "drupal__CNA-2017-0002.json",
       "organizationName": "Drupal.org",
@@ -1445,9 +1357,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 383,
-      "active_cna_count": 394,
-      "percentile": 3.0,
+      "rank": 381,
+      "active_cna_count": 392,
+      "percentile": 3.1,
       "total_cves": 402,
       "recent_cves": 402,
       "is_active": true,
@@ -1490,9 +1402,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 383,
-      "active_cna_count": 394,
-      "percentile": 3.0,
+      "rank": 381,
+      "active_cna_count": 392,
+      "percentile": 3.1,
       "total_cves": 100,
       "recent_cves": 100,
       "is_active": true,
@@ -1536,16 +1448,16 @@
         "Open Source",
         "Researcher"
       ],
-      "rank": 385,
-      "active_cna_count": 394,
-      "percentile": 2.5,
-      "total_cves": 3725,
-      "recent_cves": 3725,
+      "rank": 383,
+      "active_cna_count": 392,
+      "percentile": 2.6,
+      "total_cves": 3343,
+      "recent_cves": 3343,
       "is_active": true,
       "scores": {
-        "overall_average_score": 63.42,
+        "overall_average_score": 64.04,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 89.45,
+        "root_cause_analysis": 93.63,
         "software_identification": 0.0,
         "severity_and_impact": 0.0,
         "patchinfo": 0.0
@@ -1581,16 +1493,16 @@
         "Open Source",
         "Vendor"
       ],
-      "rank": 386,
-      "active_cna_count": 394,
+      "rank": 384,
+      "active_cna_count": 392,
       "percentile": 2.3,
-      "total_cves": 22,
-      "recent_cves": 22,
+      "total_cves": 21,
+      "recent_cves": 21,
       "is_active": true,
       "scores": {
-        "overall_average_score": 61.59,
+        "overall_average_score": 62.14,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 77.27,
+        "root_cause_analysis": 80.95,
         "software_identification": 0.0,
         "severity_and_impact": 0.0,
         "patchinfo": 0.0
@@ -1626,18 +1538,18 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 387,
-      "active_cna_count": 394,
+      "rank": 385,
+      "active_cna_count": 392,
       "percentile": 2.0,
-      "total_cves": 58,
-      "recent_cves": 58,
+      "total_cves": 53,
+      "recent_cves": 53,
       "is_active": true,
       "scores": {
-        "overall_average_score": 55.69,
+        "overall_average_score": 53.4,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 18.97,
+        "root_cause_analysis": 11.32,
         "software_identification": 0.0,
-        "severity_and_impact": 18.97,
+        "severity_and_impact": 11.32,
         "patchinfo": 0.0
       },
       "trend": {
@@ -1671,8 +1583,8 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 388,
-      "active_cna_count": 394,
+      "rank": 386,
+      "active_cna_count": 392,
       "percentile": 1.8,
       "total_cves": 3,
       "recent_cves": 3,
@@ -1715,18 +1627,18 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 389,
-      "active_cna_count": 394,
+      "rank": 387,
+      "active_cna_count": 392,
       "percentile": 1.5,
-      "total_cves": 28,
-      "recent_cves": 28,
+      "total_cves": 20,
+      "recent_cves": 20,
       "is_active": true,
       "scores": {
-        "overall_average_score": 51.07,
+        "overall_average_score": 51.5,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 3.57,
+        "root_cause_analysis": 5.0,
         "software_identification": 0.0,
-        "severity_and_impact": 3.57,
+        "severity_and_impact": 5.0,
         "patchinfo": 0.0
       },
       "trend": {
@@ -1761,11 +1673,11 @@
         "Open Source",
         "Researcher"
       ],
-      "rank": 390,
-      "active_cna_count": 394,
+      "rank": 388,
+      "active_cna_count": 392,
       "percentile": 1.3,
-      "total_cves": 380,
-      "recent_cves": 380,
+      "total_cves": 378,
+      "recent_cves": 378,
       "is_active": true,
       "scores": {
         "overall_average_score": 50.08,
@@ -1798,6 +1710,51 @@
       ]
     },
     {
+      "shortName": "mozilla",
+      "detailFile": "mozilla__CNA-2012-0002.json",
+      "organizationName": "Mozilla Corporation",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 389,
+      "active_cna_count": 392,
+      "percentile": 1.0,
+      "total_cves": 946,
+      "recent_cves": 946,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 50.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 0.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 0.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Mozilla issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.mozilla.org/en-US/security/advisories/"
+        }
+      ],
+      "officialCnaID": "CNA-2012-0002",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.mozilla.org/en-US/about/governance/policies/security-group/bugs/"
+        }
+      ]
+    },
+    {
       "shortName": "Google_Devices",
       "detailFile": "Google_Devices__CNA-2023-0040.json",
       "organizationName": "Google Devices",
@@ -1805,18 +1762,18 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 391,
-      "active_cna_count": 394,
+      "rank": 389,
+      "active_cna_count": 392,
       "percentile": 1.0,
-      "total_cves": 319,
-      "recent_cves": 319,
+      "total_cves": 317,
+      "recent_cves": 317,
       "is_active": true,
       "scores": {
-        "overall_average_score": 50.05,
+        "overall_average_score": 50.0,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 0.0,
         "software_identification": 0.0,
-        "severity_and_impact": 0.31,
+        "severity_and_impact": 0.0,
         "patchinfo": 0.0
       },
       "trend": {
@@ -1857,9 +1814,9 @@
       "cnaTypes": [
         "Open Source"
       ],
-      "rank": 392,
-      "active_cna_count": 394,
-      "percentile": 0.8,
+      "rank": 389,
+      "active_cna_count": 392,
+      "percentile": 1.0,
       "total_cves": 130,
       "recent_cves": 130,
       "is_active": true,
@@ -1901,9 +1858,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 392,
-      "active_cna_count": 394,
-      "percentile": 0.8,
+      "rank": 389,
+      "active_cna_count": 392,
+      "percentile": 1.0,
       "total_cves": 1198,
       "recent_cves": 1198,
       "is_active": true,
@@ -1934,51 +1891,6 @@
           "label": "Policy",
           "language": "",
           "url": "https://support.apple.com/en-us/HT201220"
-        }
-      ]
-    },
-    {
-      "shortName": "mozilla",
-      "detailFile": "mozilla__CNA-2012-0002.json",
-      "organizationName": "Mozilla Corporation",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 392,
-      "active_cna_count": 394,
-      "percentile": 0.8,
-      "total_cves": 947,
-      "recent_cves": 947,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 50.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 0.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 0.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Mozilla issues only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.mozilla.org/en-US/security/advisories/"
-        }
-      ],
-      "officialCnaID": "CNA-2012-0002",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.mozilla.org/en-US/about/governance/policies/security-group/bugs/"
         }
       ]
     }
