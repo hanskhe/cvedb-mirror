@@ -1,43 +1,71 @@
 {
-  "generated_at": "2027-01-01T17:46:36.332059",
+  "generated_at": "2027-01-02T00:03:36.291631",
   "year": 2027,
-  "total_cves_with_cwe": 123,
+  "total_cves_with_cwe": 182,
   "total_unique_cwes": 20,
   "top_cwes": [
     {
-      "cwe": "CWE-693",
-      "count": 19,
-      "id": "693",
-      "description": "CWE-693",
-      "name": "CWE-693"
-    },
-    {
       "cwe": "CWE-79",
-      "count": 17,
+      "count": 22,
       "id": "79",
       "description": "Cross-site Scripting (XSS)",
       "name": "CWE-79: Cross-site Scripting (XSS)"
     },
     {
       "cwe": "CWE-22",
-      "count": 10,
+      "count": 20,
       "id": "22",
       "description": "Path Traversal",
       "name": "CWE-22: Path Traversal"
     },
     {
+      "cwe": "CWE-693",
+      "count": 20,
+      "id": "693",
+      "description": "CWE-693",
+      "name": "CWE-693"
+    },
+    {
+      "cwe": "CWE-639",
+      "count": 17,
+      "id": "639",
+      "description": "CWE-639",
+      "name": "CWE-639"
+    },
+    {
+      "cwe": "CWE-918",
+      "count": 13,
+      "id": "918",
+      "description": "CWE-918",
+      "name": "CWE-918"
+    },
+    {
+      "cwe": "CWE-306",
+      "count": 11,
+      "id": "306",
+      "description": "CWE-306",
+      "name": "CWE-306"
+    },
+    {
       "cwe": "CWE-862",
-      "count": 8,
+      "count": 10,
       "id": "862",
       "description": "Missing Authorization",
       "name": "CWE-862: Missing Authorization"
     },
     {
-      "cwe": "CWE-639",
+      "cwe": "CWE-770",
       "count": 7,
-      "id": "639",
-      "description": "CWE-639",
-      "name": "CWE-639"
+      "id": "770",
+      "description": "CWE-770",
+      "name": "CWE-770"
+    },
+    {
+      "cwe": "CWE-74",
+      "count": 7,
+      "id": "74",
+      "description": "CWE-74",
+      "name": "CWE-74"
     },
     {
       "cwe": "CWE-863",
@@ -47,18 +75,11 @@
       "name": "CWE-863: Incorrect Authorization"
     },
     {
-      "cwe": "CWE-770",
-      "count": 6,
-      "id": "770",
-      "description": "CWE-770",
-      "name": "CWE-770"
-    },
-    {
-      "cwe": "CWE-918",
-      "count": 6,
-      "id": "918",
-      "description": "CWE-918",
-      "name": "CWE-918"
+      "cwe": "CWE-502",
+      "count": 7,
+      "id": "502",
+      "description": "CWE-502",
+      "name": "CWE-502"
     },
     {
       "cwe": "CWE-80",
@@ -68,11 +89,18 @@
       "name": "CWE-80"
     },
     {
-      "cwe": "CWE-502",
+      "cwe": "CWE-89",
       "count": 6,
-      "id": "502",
-      "description": "CWE-502",
-      "name": "CWE-502"
+      "id": "89",
+      "description": "SQL Injection",
+      "name": "CWE-89: SQL Injection"
+    },
+    {
+      "cwe": "CWE-307",
+      "count": 5,
+      "id": "307",
+      "description": "CWE-307",
+      "name": "CWE-307"
     },
     {
       "cwe": "CWE-59",
@@ -82,104 +110,104 @@
       "name": "CWE-59"
     },
     {
-      "cwe": "CWE-352",
+      "cwe": "CWE-125",
       "count": 4,
-      "id": "352",
-      "description": "Cross-Site Request Forgery (CSRF)",
-      "name": "CWE-352: Cross-Site Request Forgery (CSRF)"
-    },
-    {
-      "cwe": "CWE-89",
-      "count": 4,
-      "id": "89",
-      "description": "SQL Injection",
-      "name": "CWE-89: SQL Injection"
+      "id": "125",
+      "description": "Out-of-bounds Read",
+      "name": "CWE-125: Out-of-bounds Read"
     },
     {
       "cwe": "CWE-121",
-      "count": 3,
+      "count": 4,
       "id": "121",
       "description": "CWE-121",
       "name": "CWE-121"
     },
     {
-      "cwe": "CWE-307",
-      "count": 3,
-      "id": "307",
-      "description": "CWE-307",
-      "name": "CWE-307"
-    },
-    {
       "cwe": "CWE-787",
-      "count": 3,
+      "count": 4,
       "id": "787",
       "description": "Out-of-bounds Write",
       "name": "CWE-787: Out-of-bounds Write"
     },
     {
-      "cwe": "CWE-346",
-      "count": 3,
-      "id": "346",
-      "description": "CWE-346",
-      "name": "CWE-346"
+      "cwe": "CWE-88",
+      "count": 4,
+      "id": "88",
+      "description": "CWE-88",
+      "name": "CWE-88"
     },
     {
-      "cwe": "CWE-407",
-      "count": 3,
-      "id": "407",
-      "description": "CWE-407",
-      "name": "CWE-407"
-    },
-    {
-      "cwe": "CWE-362",
-      "count": 2,
-      "id": "362",
-      "description": "CWE-362",
-      "name": "CWE-362"
-    },
-    {
-      "cwe": "CWE-125",
-      "count": 2,
-      "id": "125",
-      "description": "Out-of-bounds Read",
-      "name": "CWE-125: Out-of-bounds Read"
+      "cwe": "CWE-352",
+      "count": 4,
+      "id": "352",
+      "description": "Cross-Site Request Forgery (CSRF)",
+      "name": "CWE-352: Cross-Site Request Forgery (CSRF)"
     }
   ],
   "top_cwes_limited": [
     {
-      "cwe": "CWE-693",
-      "count": 19,
-      "id": "693",
-      "description": "CWE-693",
-      "name": "CWE-693"
-    },
-    {
       "cwe": "CWE-79",
-      "count": 17,
+      "count": 22,
       "id": "79",
       "description": "Cross-site Scripting (XSS)",
       "name": "CWE-79: Cross-site Scripting (XSS)"
     },
     {
       "cwe": "CWE-22",
-      "count": 10,
+      "count": 20,
       "id": "22",
       "description": "Path Traversal",
       "name": "CWE-22: Path Traversal"
     },
     {
+      "cwe": "CWE-693",
+      "count": 20,
+      "id": "693",
+      "description": "CWE-693",
+      "name": "CWE-693"
+    },
+    {
+      "cwe": "CWE-639",
+      "count": 17,
+      "id": "639",
+      "description": "CWE-639",
+      "name": "CWE-639"
+    },
+    {
+      "cwe": "CWE-918",
+      "count": 13,
+      "id": "918",
+      "description": "CWE-918",
+      "name": "CWE-918"
+    },
+    {
+      "cwe": "CWE-306",
+      "count": 11,
+      "id": "306",
+      "description": "CWE-306",
+      "name": "CWE-306"
+    },
+    {
       "cwe": "CWE-862",
-      "count": 8,
+      "count": 10,
       "id": "862",
       "description": "Missing Authorization",
       "name": "CWE-862: Missing Authorization"
     },
     {
-      "cwe": "CWE-639",
+      "cwe": "CWE-770",
       "count": 7,
-      "id": "639",
-      "description": "CWE-639",
-      "name": "CWE-639"
+      "id": "770",
+      "description": "CWE-770",
+      "name": "CWE-770"
+    },
+    {
+      "cwe": "CWE-74",
+      "count": 7,
+      "id": "74",
+      "description": "CWE-74",
+      "name": "CWE-74"
     },
     {
       "cwe": "CWE-863",
@@ -189,18 +217,11 @@
       "name": "CWE-863: Incorrect Authorization"
     },
     {
-      "cwe": "CWE-770",
-      "count": 6,
-      "id": "770",
-      "description": "CWE-770",
-      "name": "CWE-770"
-    },
-    {
-      "cwe": "CWE-918",
-      "count": 6,
-      "id": "918",
-      "description": "CWE-918",
-      "name": "CWE-918"
+      "cwe": "CWE-502",
+      "count": 7,
+      "id": "502",
+      "description": "CWE-502",
+      "name": "CWE-502"
     },
     {
       "cwe": "CWE-80",
@@ -210,11 +231,18 @@
       "name": "CWE-80"
     },
     {
-      "cwe": "CWE-502",
+      "cwe": "CWE-89",
       "count": 6,
-      "id": "502",
-      "description": "CWE-502",
-      "name": "CWE-502"
+      "id": "89",
+      "description": "SQL Injection",
+      "name": "CWE-89: SQL Injection"
+    },
+    {
+      "cwe": "CWE-307",
+      "count": 5,
+      "id": "307",
+      "description": "CWE-307",
+      "name": "CWE-307"
     },
     {
       "cwe": "CWE-59",
@@ -224,67 +252,39 @@
       "name": "CWE-59"
     },
     {
-      "cwe": "CWE-352",
+      "cwe": "CWE-125",
       "count": 4,
-      "id": "352",
-      "description": "Cross-Site Request Forgery (CSRF)",
-      "name": "CWE-352: Cross-Site Request Forgery (CSRF)"
-    },
-    {
-      "cwe": "CWE-89",
-      "count": 4,
-      "id": "89",
-      "description": "SQL Injection",
-      "name": "CWE-89: SQL Injection"
+      "id": "125",
+      "description": "Out-of-bounds Read",
+      "name": "CWE-125: Out-of-bounds Read"
     },
     {
       "cwe": "CWE-121",
-      "count": 3,
+      "count": 4,
       "id": "121",
       "description": "CWE-121",
       "name": "CWE-121"
     },
     {
-      "cwe": "CWE-307",
-      "count": 3,
-      "id": "307",
-      "description": "CWE-307",
-      "name": "CWE-307"
-    },
-    {
       "cwe": "CWE-787",
-      "count": 3,
+      "count": 4,
       "id": "787",
       "description": "Out-of-bounds Write",
       "name": "CWE-787: Out-of-bounds Write"
     },
     {
-      "cwe": "CWE-346",
-      "count": 3,
-      "id": "346",
-      "description": "CWE-346",
-      "name": "CWE-346"
+      "cwe": "CWE-88",
+      "count": 4,
+      "id": "88",
+      "description": "CWE-88",
+      "name": "CWE-88"
     },
     {
-      "cwe": "CWE-407",
-      "count": 3,
-      "id": "407",
-      "description": "CWE-407",
-      "name": "CWE-407"
-    },
-    {
-      "cwe": "CWE-362",
-      "count": 2,
-      "id": "362",
-      "description": "CWE-362",
-      "name": "CWE-362"
-    },
-    {
-      "cwe": "CWE-125",
-      "count": 2,
-      "id": "125",
-      "description": "Out-of-bounds Read",
-      "name": "CWE-125: Out-of-bounds Read"
+      "cwe": "CWE-352",
+      "count": 4,
+      "id": "352",
+      "description": "Cross-Site Request Forgery (CSRF)",
+      "name": "CWE-352: Cross-Site Request Forgery (CSRF)"
     }
   ]
 }

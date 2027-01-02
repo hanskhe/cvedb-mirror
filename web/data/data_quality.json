@@ -8,7 +8,7 @@
     "normalized_matches": 6,
     "partial_matches": 4,
     "unmatched": 27,
-    "exact_match_cves": 433407,
+    "exact_match_cves": 433468,
     "case_mismatch_cves": 186,
     "org_name_match_cves": 882,
     "normalized_match_cves": 1781,
@@ -20,7 +20,7 @@
   "exact_matches": [
     {
       "cna_name": "mitre",
-      "cve_count": 115933,
+      "cve_count": 115938,
       "kev_count": 349,
       "epss_high_count": 1781,
       "official_short_name": "mitre",
@@ -53,7 +53,7 @@
     },
     {
       "cna_name": "Patchstack",
-      "cve_count": 21730,
+      "cve_count": 21733,
       "kev_count": 0,
       "epss_high_count": 13,
       "official_short_name": "Patchstack",
@@ -64,7 +64,7 @@
     },
     {
       "cna_name": "VulDB",
-      "cve_count": 19949,
+      "cve_count": 19965,
       "kev_count": 6,
       "epss_high_count": 34,
       "official_short_name": "VulDB",
@@ -86,12 +86,23 @@
     },
     {
       "cna_name": "VulnCheck",
-      "cve_count": 17715,
+      "cve_count": 17750,
       "kev_count": 21,
       "epss_high_count": 42,
       "official_short_name": "VulnCheck",
       "official_org_name": "VulnCheck",
       "official_id": "CNA-2023-0021",
+      "match_type": "exact_short",
+      "confidence": "high"
+    },
+    {
+      "cna_name": "Wordfence",
+      "cve_count": 13137,
+      "kev_count": 1,
+      "epss_high_count": 58,
+      "official_short_name": "Wordfence",
+      "official_org_name": "Wordfence",
+      "official_id": "CNA-2021-0022",
       "match_type": "exact_short",
       "confidence": "high"
     },
@@ -103,17 +114,6 @@
       "official_short_name": "oracle",
       "official_org_name": "Oracle",
       "official_id": "CNA-2008-0001",
-      "match_type": "exact_short",
-      "confidence": "high"
-    },
-    {
-      "cna_name": "Wordfence",
-      "cve_count": 13135,
-      "kev_count": 1,
-      "epss_high_count": 58,
-      "official_short_name": "Wordfence",
-      "official_org_name": "Wordfence",
-      "official_id": "CNA-2021-0022",
       "match_type": "exact_short",
       "confidence": "high"
     },
