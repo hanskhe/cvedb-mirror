@@ -1,15 +1,15 @@
 {
-  "generated_at": "2027-01-02T00:05:12.921983",
+  "generated_at": "2027-01-02T07:01:07.768488",
   "statistics": {
     "year": 2027,
-    "total_cves": 252,
-    "total_days_with_data": 1,
-    "average_per_day": 252.0,
+    "total_cves": 323,
+    "total_days_with_data": 2,
+    "average_per_day": 161.5,
     "peak_day": {
       "date": "2027-01-01",
       "count": 252
     },
-    "average_cvss": 6.3
+    "average_cvss": 5.85
   },
   "daily_data": [
     {
@@ -17,11 +17,17 @@
       "value": 252,
       "avg_cvss": 6.3,
       "cvss_count": 246
+    },
+    {
+      "date": "2027-01-02",
+      "value": 71,
+      "avg_cvss": 5.4,
+      "cvss_count": 67
     }
   ],
   "metadata": {
     "year": 2027,
-    "total_days": 1,
+    "total_days": 2,
     "data_source": "NVD JSONL",
     "analysis_type": "current_year_calendar"
   }

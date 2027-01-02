@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-02T00:06:17.802294Z",
-  "data_as_of": "2027-01-01T23:57:49.416175Z",
+  "generated_at": "2027-01-02T07:01:58.821494Z",
+  "data_as_of": "2027-01-02T06:54:04.014907Z",
   "data_age_hours": 0.0,
-  "source_last_run": "2027-01-01T23:42:06.855006+00:00",
-  "source_age_hours": 0.3,
-  "source_cve_count": 457405,
+  "source_last_run": "2027-01-02T06:41:33.490580+00:00",
+  "source_age_hours": 0.2,
+  "source_cve_count": 457476,
   "current_year": 2027,
   "yearly_summary": {
     "years": {
@@ -122,7 +122,7 @@
       },
       "2027": {
         "year": 2027,
-        "total_cves": 252
+        "total_cves": 323
       }
     }
   },
@@ -354,15 +354,15 @@
       },
       {
         "year": 2027,
-        "cves": 252,
-        "growth_rate": 80.0,
-        "growth_absolute": 112,
+        "cves": 323,
+        "growth_rate": 130.7,
+        "growth_absolute": 183,
         "is_ytd": true,
-        "projected_full_year": 45990,
-        "ytd_vs_prev_full": -99.8,
-        "ytd_vs_prev_ytd": 80.0,
+        "projected_full_year": 58947,
+        "ytd_vs_prev_full": -99.7,
+        "ytd_vs_prev_ytd": 130.7,
         "prev_year_ytd_actual": 140,
-        "growth_rate_3yr_avg": 80.0
+        "growth_rate_3yr_avg": 130.7
       }
     ]
   },
@@ -370,8 +370,8 @@
     "score_distribution": {
       "v2.0": {
         "10.0": 9235,
-        "5.0": 27406,
-        "7.5": 27863,
+        "5.0": 27408,
+        "7.5": 27865,
         "4.6": 5472,
         "5.1": 1187,
         "3.7": 152,
@@ -389,7 +389,7 @@
         "7.6": 1267,
         "7.1": 1041,
         "4.0": 9441,
-        "9.0": 3991,
+        "9.0": 3992,
         "4.3": 27332,
         "3.5": 7526,
         "3.3": 1580,
@@ -405,7 +405,7 @@
         "9.4": 125,
         "5.8": 4365,
         "8.8": 46,
-        "6.5": 10027,
+        "6.5": 10029,
         "4.4": 1031,
         "5.2": 589,
         "4.8": 95,
@@ -530,40 +530,40 @@
         "0.0": 4
       },
       "v3.1": {
-        "5.3": 14079,
-        "7.5": 26791,
+        "5.3": 14084,
+        "7.5": 26793,
         "9.8": 22533,
         "8.2": 2815,
         "7.8": 23259,
         "5.5": 18041,
-        "7.1": 8558,
+        "7.1": 8559,
         "8.8": 22466,
-        "7.3": 6405,
+        "7.3": 6407,
         "9.1": 4236,
         "3.3": 2323,
-        "6.5": 22502,
-        "6.1": 11156,
-        "4.8": 3331,
-        "7.0": 2704,
-        "5.9": 4583,
+        "6.5": 22510,
+        "6.1": 11159,
+        "4.8": 3338,
+        "7.0": 2706,
+        "5.9": 4589,
         "8.4": 1819,
-        "3.7": 1743,
-        "4.7": 2695,
+        "3.7": 1747,
+        "4.7": 2696,
         "7.4": 1819,
         "4.5": 277,
-        "4.3": 14370,
+        "4.3": 14376,
         "5.0": 1107,
-        "6.3": 6835,
-        "5.6": 530,
+        "6.3": 6838,
+        "5.6": 531,
         "8.1": 7064,
         "7.2": 5926,
-        "5.4": 12705,
+        "5.4": 12706,
         "4.6": 1105,
-        "6.8": 2882,
+        "6.8": 2885,
         "4.4": 2230,
-        "9.9": 1940,
+        "9.9": 1941,
         "5.8": 769,
-        "7.7": 1640,
+        "7.7": 1641,
         "5.7": 842,
         "6.0": 705,
         "9.6": 1826,
@@ -573,12 +573,12 @@
         "7.6": 1383,
         "9.3": 1084,
         "4.9": 2486,
-        "4.2": 935,
+        "4.2": 936,
         "4.0": 791,
         "3.4": 190,
         "8.0": 1569,
         "6.6": 976,
-        "6.4": 4756,
+        "6.4": 4757,
         "8.6": 1767,
         "6.2": 1272,
         "5.1": 448,
@@ -590,10 +590,10 @@
         "2.4": 840,
         "3.5": 2650,
         "8.3": 1402,
-        "3.1": 1329,
+        "3.1": 1335,
         "3.8": 448,
         "1.9": 63,
-        "2.6": 212,
+        "2.6": 214,
         "3.6": 164,
         "2.8": 134,
         "9.4": 341,
@@ -616,34 +616,34 @@
         "9.2": 9
       },
       "v4.0": {
-        "7.1": 3076,
+        "7.1": 3082,
         "8.7": 5328,
         "10.0": 462,
         "7.3": 685,
         "9.3": 2838,
         "7.2": 554,
-        "8.6": 1961,
-        "6.9": 5293,
+        "8.6": 1963,
+        "6.9": 5294,
         "5.9": 451,
-        "5.1": 3079,
+        "5.1": 3082,
         "8.8": 1002,
-        "5.3": 5960,
-        "2.1": 3998,
+        "5.3": 5964,
+        "2.1": 4003,
         "9.2": 824,
-        "6.3": 1534,
-        "5.5": 3436,
+        "6.3": 1535,
+        "5.5": 3438,
         "5.2": 118,
         "9.1": 320,
         "2.0": 1273,
         "4.8": 1192,
         "5.4": 327,
-        "2.3": 1034,
+        "2.3": 1036,
         "8.2": 1001,
         "9.4": 677,
         "1.9": 951,
         "9.0": 131,
         "1.0": 68,
-        "8.5": 1707,
+        "8.5": 1708,
         "7.5": 280,
         "8.9": 423,
         "5.7": 320,
@@ -651,14 +651,14 @@
         "7.7": 760,
         "6.7": 185,
         "6.8": 895,
-        "4.6": 296,
+        "4.6": 297,
         "8.1": 52,
         "1.8": 90,
         "8.4": 766,
         "6.4": 134,
         "1.3": 216,
-        "6.0": 775,
-        "8.3": 684,
+        "6.0": 776,
+        "8.3": 685,
         "5.6": 111,
         "7.4": 1038,
         "1.2": 79,
@@ -668,7 +668,7 @@
         "9.5": 140,
         "6.5": 36,
         "9.9": 44,
-        "7.6": 360,
+        "7.6": 362,
         "5.8": 225,
         "4.3": 50,
         "4.1": 62,
@@ -708,7 +708,7 @@
       }
     },
     "kev_global_count": 1883,
-    "total_scores_all_versions": 615721
+    "total_scores_all_versions": 615827
   },
   "epss_analysis": {
     "statistics": {
@@ -770,7 +770,7 @@
       {
         "id": "79",
         "name": "CWE-79: Cross-site Scripting (XSS)",
-        "count": 59306,
+        "count": 59310,
         "description": "Cross-site Scripting (XSS)"
       },
       {
@@ -782,13 +782,13 @@
       {
         "id": "787",
         "name": "CWE-787: Out-of-bounds Write",
-        "count": 18751,
+        "count": 18753,
         "description": "Out-of-bounds Write"
       },
       {
         "id": "862",
         "name": "CWE-862: Missing Authorization",
-        "count": 14726,
+        "count": 14732,
         "description": "Missing Authorization"
       },
       {
@@ -800,13 +800,13 @@
       {
         "id": "22",
         "name": "CWE-22: Path Traversal",
-        "count": 13385,
+        "count": 13386,
         "description": "Path Traversal"
       },
       {
         "id": "125",
         "name": "CWE-125: Out-of-bounds Read",
-        "count": 13177,
+        "count": 13185,
         "description": "Out-of-bounds Read"
       },
       {
@@ -828,20 +828,20 @@
         "description": "Buffer Overflow"
       }
     ],
-    "total_cves_with_cwe": 305128,
-    "total_unique_cwes": 72
+    "total_cves_with_cwe": 305160,
+    "total_unique_cwes": 73
   },
   "cna_analysis": {
     "cna_list": [
       {
         "name": "mitre",
         "assigner_org_id": "8254265b-2729-46b6-b9e3-3dfca2d5bfca",
-        "count": 115938,
+        "count": 115976,
         "years_active": 29,
         "first_cve_year": 1999,
         "last_cve_year": 2027,
         "first_cve_date": "1999-09-29T00:00:00.000Z",
-        "last_cve_date": "2027-01-01T22:53:59.112Z",
+        "last_cve_date": "2027-01-02T06:10:25.827Z",
         "days_since_last_cve": 0,
         "activity_status": "Active",
         "is_official": true,
@@ -877,7 +877,7 @@
           "2023": 6237,
           "2024": 5909,
           "2026": 4124,
-          "2027": 12
+          "2027": 50
         },
         "years_active_list": [
           1999,
@@ -999,12 +999,12 @@
       {
         "name": "VulDB",
         "assigner_org_id": "1af790b2-7ee1-4545-860a-a788eba489b5",
-        "count": 19965,
+        "count": 19973,
         "years_active": 6,
         "first_cve_year": 2022,
         "last_cve_year": 2027,
         "first_cve_date": "2022-03-28T18:00:15.000Z",
-        "last_cve_date": "2027-01-01T22:45:09.489Z",
+        "last_cve_date": "2027-01-02T06:15:11.227Z",
         "days_since_last_cve": 0,
         "activity_status": "Active",
         "is_official": true,
@@ -1017,7 +1017,7 @@
           "2024": 2930,
           "2026": 8333,
           "2025": 5901,
-          "2027": 17
+          "2027": 25
         },
         "years_active_list": [
           2022,
@@ -1085,12 +1085,12 @@
       {
         "name": "VulnCheck",
         "assigner_org_id": "83251b91-4cc7-4094-a5c7-464a1b83ea10",
-        "count": 17750,
+        "count": 17772,
         "years_active": 5,
         "first_cve_year": 2023,
         "last_cve_year": 2027,
         "first_cve_date": "2023-04-19T19:10:12.523Z",
-        "last_cve_date": "2027-01-01T17:58:16.547Z",
+        "last_cve_date": "2027-01-02T03:27:57.022Z",
         "days_since_last_cve": 0,
         "activity_status": "Active",
         "is_official": true,
@@ -1100,7 +1100,7 @@
         "cves_by_year": {
           "2026": 16468,
           "2025": 1072,
-          "2027": 162,
+          "2027": 184,
           "2023": 10,
           "2024": 38
         },
@@ -1304,7 +1304,7 @@
         "last_cve_year": 2026,
         "first_cve_date": "2011-05-16T17:00:00.000Z",
         "last_cve_date": "2026-12-18T01:27:15.901Z",
-        "days_since_last_cve": 14,
+        "days_since_last_cve": 15,
         "activity_status": "Active",
         "is_official": true,
         "cna_types": [
@@ -1436,13 +1436,13 @@
       {
         "name": "WPScan",
         "assigner_org_id": "1bfdd5d7-9bf6-4a53-96ea-42e2716d7a81",
-        "count": 7009,
-        "years_active": 6,
+        "count": 7010,
+        "years_active": 7,
         "first_cve_year": 2021,
-        "last_cve_year": 2026,
+        "last_cve_year": 2027,
         "first_cve_date": "2021-03-18T14:57:47.000Z",
-        "last_cve_date": "2026-12-30T06:00:15.014Z",
-        "days_since_last_cve": 2,
+        "last_cve_date": "2027-01-02T06:00:08.147Z",
+        "days_since_last_cve": 0,
         "activity_status": "Active",
         "is_official": true,
         "cna_types": [
@@ -1454,11 +1454,12 @@
           "2024": 773,
           "2022": 1144,
           "2023": 935,
-          "2026": 2815
+          "2026": 2815,
+          "2027": 1
         },
         "years_active_list": [
           2021,
-          2026
+          2027
         ],
         "severity_distribution": {},
         "top_cwe_types": {},
@@ -1567,7 +1568,7 @@
         "last_cve_year": 2026,
         "first_cve_date": "2012-05-09T10:00:00.000Z",
         "last_cve_date": "2026-12-18T01:41:33.684Z",
-        "days_since_last_cve": 14,
+        "days_since_last_cve": 15,
         "activity_status": "Active",
         "is_official": true,
         "cna_types": [
@@ -1735,7 +1736,7 @@
         "last_cve_year": 2026,
         "first_cve_date": "2010-06-25T18:00:00.000Z",
         "last_cve_date": "2026-12-28T04:18:08.199Z",
-        "days_since_last_cve": 4,
+        "days_since_last_cve": 5,
         "activity_status": "Active",
         "is_official": true,
         "cna_types": [
@@ -2265,6 +2266,12 @@
         "value": 252,
         "avg_cvss": 6.3,
         "cvss_count": 246
+      },
+      {
+        "date": "2027-01-02",
+        "value": 71,
+        "avg_cvss": 5.4,
+        "cvss_count": 67
       }
     ]
   }
